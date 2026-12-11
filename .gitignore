@@ -1,0 +1,26 @@
+cat >> .gitignore <<'EOF'
+
+# Dependencies and build outputs
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local backups and archives
+*.zip
+*.tar.gz
+*.sql
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+EOF*.tsbuildinfo

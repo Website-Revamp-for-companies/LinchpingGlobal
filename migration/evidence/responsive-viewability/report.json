@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-07",
+  "scope": "Full-site responsive viewability audit, all five public routes plus one service-detail route.",
+  "server": "next start (production build)",
+  "widths": [320,360,390,414,480,600,700,768,820,912,1024,1100,1180,1280,1366,1440,1512,1600,1728,1920,2560],
+  "routes": ["/","/about-us/","/services/","/portfolio/","/contact-us/","/services/agentic-ai/"],
+  "combinations": 126,
+  "method": "Per route/width: settle scroll animations, then measure document scrollWidth vs clientWidth, every element's box against the viewport, and every text run's ink extent against its nearest clipping ancestor.",
+  "results": {
+    "horizontalPageScroll": {"before": 0, "after": 0, "note": "No route scrolls horizontally at any width, before or after."},
+    "footerWordmarkClipped": {"before": "width <390px and >=1600px", "after": "none at any width"},
+    "headingRevealMasks": {"status": "clean", "note": "Audit flagged lp-split__i / lp-accent runs as clipped; direct measurement of glyph ink against the mask box returns 0px past the mask for every word (see accent.mjs output). False positive of the ancestor walk, not a layout defect."},
+    "remainingFlags": {
+      "marquee": "Intentional infinite ticker; items outside the window are by design.",
+      "decorative": "Hero gradient blobs (i, .lp-hero__grain) and the CTA rings extend past the viewport inside overflow-hidden parents; they never create page scroll.",
+      "whatsapp": "The WhatsApp pill label is max-width:0 until hover, by design."
+    }
+  },
+  "fixes": [
+    {
+      "id": "footer-wordmark-clipped",
+      "symptom": "The giant footer wordmark lost its final letters, so 'Linchpin' read as 'Linchpir' on laptop-class screens.",
+      "cause": "font-size used 21vw while the column is capped at --max (1360px). Past ~1512px the type kept growing and the column did not, so the word overran its own overflow:hidden box by 75px.",
+      "fix": "The element is now an inline-size container and the type is sized from the column (calc(100cqw / 4.32)), so the word fills the column edge to edge at every width. The old clamp() stays first as the pre-container-query fallback.",
+      "measuredOverflowPx": {"320": "58 -> 0", "360": "18 -> 0", "1600": "75 -> 0", "1728": "75 -> 0", "1920": "75 -> 0", "2560": "75 -> 0"}
+    },
+    {
+      "id": "footer-wordmark-invisible-in-day-theme",
+      "symptom": "The same wordmark was completely invisible in the light theme.",
+      "cause": "-webkit-text-stroke was hard-coded to rgba(238,241,246,.26), a near-white stroke, which disappears on the light footer ground.",
+      "fix": "The stroke now uses rgba(var(--fg-rgb), .26), so it follows the active theme."
+    }
+  ],
+  "evidence": {
+    "screenshots": "footer-wordmark-*.png (7 widths), word-{dark,light}-*-{before,after}.png",
+    "scripts": ["responsive-audit.mjs", "footer-word.mjs", "accent.mjs"],
+    "logs": ["report-before.txt", "report-after.txt"]
+  },
+  "notRevalidated": "Virtual-tour internals, form delivery, and commercial claims are out of this audit's scope."
+}

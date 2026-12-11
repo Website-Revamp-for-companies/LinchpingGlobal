@@ -1,0 +1,2312 @@
+
+✗ 320px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-106..293] vs 320
+    over: i [-36..560] vs 320
+    over: i [19..511] vs 320
+    over: div.lp-hero__grain [-153..487] vs 320
+    over: div.lp-marquee__track [-124..5899] vs 320
+    over: span.lp-marquee__item [-124..124] vs 320
+    over: span.lp-marquee__item [124..431] vs 320
+    over: svg [361..402] vs 320
+    over: circle [363..401] vs 320
+    over: circle [369..395] vs 320
+    over: path [374..390] vs 320
+    over: circle [381..384] vs 320
+    clip: span.lp-marquee__item "Agentic AI" cutL=124 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=82 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=420 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=778 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=1119 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1536 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=2045 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2539 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2787 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=3094 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3432 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3790 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=4131 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4548 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=5057 by div.lp-marquee @28.8px
+
+✗ 320px  /about-us/  — 12 element(s) past viewport; 13 clipped text run(s)
+    over: i [-103..289] vs 320
+    over: i [-34..557] vs 320
+    over: i [28..500] vs 320
+    over: div.lp-hero__grain [-166..474] vs 320
+    over: div.lp-marquee__track [-100..6950] vs 320
+    over: span.lp-marquee__item [-100..119] vs 320
+    over: span.lp-marquee__item [119..1067] vs 320
+    over: svg [997..1039] vs 320
+    over: circle [998..1037] vs 320
+    over: circle [1005..1032] vs 320
+    over: path [1009..1027] vs 320
+    over: circle [1014..1017] vs 320
+    clip: span.lp-marquee__item "Envision" cutL=100 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=719 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=956 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1904 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2129 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3077 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3296 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4244 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4481 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5429 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5654 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6602 by div.lp-marquee @28.8px
+    clip: span "Linchpin" cutL=0 cutR=58 by div.lp-footer__word @80px
+
+✗ 320px  /services/  — 7 element(s) past viewport; 7 clipped text run(s)
+    over: i [-103..289] vs 320
+    over: i [-35..558] vs 320
+    over: i [27..500] vs 320
+    over: div.lp-hero__grain [-170..470] vs 320
+    over: div.lp-cta__glow [-9..329] vs 320
+    over: i [-68..388] vs 320
+    over: i [-144..464] vs 320
+    clip: em.lp-accent "the" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "big" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: em.lp-accent "picture" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "are" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "you" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "building?" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span "Linchpin" cutL=0 cutR=58 by div.lp-footer__word @80px
+
+✗ 320px  /portfolio/  — 7 element(s) past viewport; 7 clipped text run(s)
+    over: i [-108..296] vs 320
+    over: i [-37..562] vs 320
+    over: i [14..518] vs 320
+    over: div.lp-hero__grain [-173..467] vs 320
+    over: div.lp-cta__glow [-52..372] vs 320
+    over: i [-44..364] vs 320
+    over: i [-120..440] vs 320
+    clip: span.lp-split__i "Have" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "in" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: em.lp-accent "mind?" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span "Linchpin" cutL=0 cutR=58 by div.lp-footer__word @80px
+    clip: span "WhatsApp Us" cutL=0 cutR=65 by body.lp-body @14.5px
+
+✗ 320px  /contact-us/  — 4 element(s) past viewport; 1 clipped text run(s)
+    over: i [-103..289] vs 320
+    over: i [-34..557] vs 320
+    over: i [28..500] vs 320
+    over: div.lp-hero__grain [-166..474] vs 320
+    clip: span "Linchpin" cutL=0 cutR=58 by div.lp-footer__word @80px
+
+✗ 320px  /services/agentic-ai/  — 7 element(s) past viewport; 4 clipped text run(s)
+    over: i [-103..290] vs 320
+    over: i [-35..558] vs 320
+    over: i [26..502] vs 320
+    over: div.lp-hero__grain [-173..467] vs 320
+    over: div.lp-cta__glow [-9..329] vs 320
+    over: i [-75..395] vs 320
+    over: i [-151..471] vs 320
+    clip: em.lp-accent "Coding" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "Agents" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span "Linchpin" cutL=0 cutR=58 by div.lp-footer__word @80px
+
+✗ 360px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-105..292] vs 360
+    over: i [6..602] vs 360
+    over: i [29..519] vs 360
+    over: div.lp-hero__grain [-168..552] vs 360
+    over: div.lp-marquee__track [-128..5896] vs 360
+    over: span.lp-marquee__item [-128..121] vs 360
+    over: span.lp-marquee__item [121..428] vs 360
+    over: svg [358..399] vs 360
+    over: circle [360..397] vs 360
+    over: circle [366..392] vs 360
+    over: path [371..387] vs 360
+    over: circle [378..381] vs 360
+    clip: span.lp-marquee__item "Agentic AI" cutL=128 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=39 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=377 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=735 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=1076 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1493 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=2002 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2496 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2744 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=3051 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3389 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3747 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=4088 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4505 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=5014 by div.lp-marquee @28.8px
+
+✗ 360px  /about-us/  — 12 element(s) past viewport; 13 clipped text run(s)
+    over: i [-103..289] vs 360
+    over: i [8..599] vs 360
+    over: i [36..508] vs 360
+    over: div.lp-hero__grain [-187..533] vs 360
+    over: div.lp-marquee__track [-99..6951] vs 360
+    over: span.lp-marquee__item [-99..120] vs 360
+    over: span.lp-marquee__item [120..1068] vs 360
+    over: svg [998..1040] vs 360
+    over: circle [999..1039] vs 360
+    over: circle [1006..1033] vs 360
+    over: path [1010..1028] vs 360
+    over: circle [1015..1018] vs 360
+    clip: span.lp-marquee__item "Envision" cutL=99 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=680 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=917 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1865 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2090 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3038 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3257 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4205 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4442 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5390 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5615 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6563 by div.lp-marquee @28.8px
+    clip: span "Linchpin" cutL=0 cutR=18 by div.lp-footer__word @80px
+
+✗ 360px  /services/  — 6 element(s) past viewport; 4 clipped text run(s)
+    over: i [-103..289] vs 360
+    over: i [8..600] vs 360
+    over: i [36..509] vs 360
+    over: div.lp-hero__grain [-191..529] vs 360
+    over: i [-49..409] vs 360
+    over: i [-125..485] vs 360
+    clip: span.lp-split__i "are" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "you" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "building?" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span "Linchpin" cutL=0 cutR=18 by div.lp-footer__word @80px
+
+✗ 360px  /portfolio/  — 7 element(s) past viewport; 7 clipped text run(s)
+    over: i [-108..297] vs 360
+    over: i [6..604] vs 360
+    over: i [22..529] vs 360
+    over: div.lp-hero__grain [-202..518] vs 360
+    over: div.lp-cta__glow [-66..426] vs 360
+    over: i [-27..387] vs 360
+    over: i [-103..463] vs 360
+    clip: span.lp-split__i "Have" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "in" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: em.lp-accent "mind?" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span "Linchpin" cutL=0 cutR=18 by div.lp-footer__word @80px
+    clip: span "WhatsApp Us" cutL=0 cutR=65 by body.lp-body @14.5px
+
+✗ 360px  /contact-us/  — 4 element(s) past viewport; 1 clipped text run(s)
+    over: i [-103..289] vs 360
+    over: i [8..599] vs 360
+    over: i [37..508] vs 360
+    over: div.lp-hero__grain [-187..533] vs 360
+    clip: span "Linchpin" cutL=0 cutR=18 by div.lp-footer__word @80px
+
+✗ 360px  /services/agentic-ai/  — 6 element(s) past viewport; 11 clipped text run(s)
+    over: i [-103..290] vs 360
+    over: i [7..600] vs 360
+    over: i [35..510] vs 360
+    over: div.lp-hero__grain [-194..526] vs 360
+    over: i [-54..414] vs 360
+    over: i [-130..490] vs 360
+    clip: span.lp-split__i "What" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: span.lp-split__i "we" cutL=0 cutR=3 by span.lp-split__w @36.8px
+    clip: em.lp-accent "build" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: em.lp-accent "for" cutL=0 cutR=3 by span.lp-split__w @36.8px
+    clip: em.lp-accent "you" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: span.lp-split__i "Related" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: em.lp-accent "Coding" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "Agents" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span "Linchpin" cutL=0 cutR=18 by div.lp-footer__word @80px
+
+✗ 390px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-105..292] vs 390
+    over: i [38..634] vs 390
+    over: i [36..526] vs 390
+    over: div.lp-hero__grain [-182..598] vs 390
+    over: div.lp-marquee__track [-125..5898] vs 390
+    over: span.lp-marquee__item [-125..123] vs 390
+    over: span.lp-marquee__item [123..430] vs 390
+    over: svg [360..401] vs 390
+    over: circle [362..400] vs 390
+    over: circle [368..394] vs 390
+    over: span.lp-marquee__item [430..768] vs 390
+    over: svg [698..739] vs 390
+    clip: span.lp-marquee__item "Agentic AI" cutL=125 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=11 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=349 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=707 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=1048 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1465 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1974 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2468 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2716 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=3023 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3361 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3719 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=4060 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4477 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=4986 by div.lp-marquee @28.8px
+
+✗ 390px  /about-us/  — 12 element(s) past viewport; 13 clipped text run(s)
+    over: i [-103..289] vs 390
+    over: i [39..631] vs 390
+    over: i [43..515] vs 390
+    over: div.lp-hero__grain [-203..577] vs 390
+    over: div.lp-marquee__track [-98..6953] vs 390
+    over: span.lp-marquee__item [-98..121] vs 390
+    over: span.lp-marquee__item [121..1069] vs 390
+    over: svg [999..1041] vs 390
+    over: circle [1001..1040] vs 390
+    over: circle [1007..1035] vs 390
+    over: path [1011..1030] vs 390
+    over: circle [1016..1020] vs 390
+    clip: em.lp-accent "Impact." cutL=0 cutR=2 by span.lp-split__w @42.9px
+    clip: span.lp-marquee__item "Envision" cutL=98 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=651 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=888 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1836 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2061 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3009 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3229 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4177 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4414 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5362 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5587 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6535 by div.lp-marquee @28.8px
+
+✗ 390px  /services/  — 6 element(s) past viewport; 6 clipped text run(s)
+    over: i [-103..289] vs 390
+    over: i [39..631] vs 390
+    over: i [43..515] vs 390
+    over: div.lp-hero__grain [-203..577] vs 390
+    over: i [-31..421] vs 390
+    over: i [-107..497] vs 390
+    clip: em.lp-accent "the" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "big" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: em.lp-accent "picture" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "are" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "you" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "building?" cutL=0 cutR=2 by span.lp-split__w @40px
+
+✗ 390px  /portfolio/  — 7 element(s) past viewport; 6 clipped text run(s)
+    over: i [-109..297] vs 390
+    over: i [37..636] vs 390
+    over: i [28..536] vs 390
+    over: div.lp-hero__grain [-218..562] vs 390
+    over: div.lp-cta__glow [-129..519] vs 390
+    over: i [-15..405] vs 390
+    over: i [-90..480] vs 390
+    clip: span.lp-split__i "Have" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "in" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: em.lp-accent "mind?" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span "WhatsApp Us" cutL=0 cutR=65 by body.lp-body @14.5px
+
+✗ 390px  /contact-us/  — 4 element(s) past viewport
+    over: i [-103..289] vs 390
+    over: i [39..631] vs 390
+    over: i [43..514] vs 390
+    over: div.lp-hero__grain [-199..581] vs 390
+
+✗ 390px  /services/agentic-ai/  — 7 element(s) past viewport; 2 clipped text run(s)
+    over: i [-103..289] vs 390
+    over: i [39..631] vs 390
+    over: i [42..516] vs 390
+    over: div.lp-hero__grain [-207..573] vs 390
+    over: div.lp-cta__glow [-101..491] vs 390
+    over: i [-34..424] vs 390
+    over: i [-110..500] vs 390
+    clip: em.lp-accent "Agents" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=2 by span.lp-split__w @40px
+
+✗ 414px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-106..293] vs 414
+    over: i [63..660] vs 414
+    over: i [40..532] vs 414
+    over: div.lp-hero__grain [-196..632] vs 414
+    over: div.lp-marquee__track [-133..5891] vs 414
+    over: span.lp-marquee__item [-133..116] vs 414
+    over: span.lp-marquee__item [116..422] vs 414
+    over: span.lp-marquee__item [422..760] vs 414
+    over: svg [691..732] vs 414
+    over: circle [693..730] vs 414
+    over: circle [698..725] vs 414
+    over: path [704..719] vs 414
+    clip: em.lp-accent "Picture." cutL=0 cutR=2 by span.lp-split__w @45.54px
+    clip: span.lp-marquee__item "Agentic AI" cutL=133 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=318 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=676 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=1017 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1433 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1942 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2436 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2685 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=2991 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3329 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3688 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=4029 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4445 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=4954 by div.lp-marquee @28.8px
+
+✗ 414px  /about-us/  — 12 element(s) past viewport; 12 clipped text run(s)
+    over: i [-103..289] vs 414
+    over: i [65..657] vs 414
+    over: i [48..520] vs 414
+    over: div.lp-hero__grain [-215..613] vs 414
+    over: div.lp-marquee__track [-102..6949] vs 414
+    over: span.lp-marquee__item [-102..118] vs 414
+    over: span.lp-marquee__item [118..1066] vs 414
+    over: svg [995..1038] vs 414
+    over: circle [997..1036] vs 414
+    over: circle [1003..1031] vs 414
+    over: path [1008..1026] vs 414
+    over: circle [1013..1016] vs 414
+    clip: span.lp-marquee__item "Envision" cutL=102 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=624 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=861 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1809 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2034 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2982 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3201 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4149 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4386 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5334 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5559 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6507 by div.lp-marquee @28.8px
+
+✗ 414px  /services/  — 6 element(s) past viewport; 3 clipped text run(s)
+    over: i [-103..289] vs 414
+    over: i [65..656] vs 414
+    over: i [48..520] vs 414
+    over: div.lp-hero__grain [-215..613] vs 414
+    over: i [-20..434] vs 414
+    over: i [-96..510] vs 414
+    clip: span.lp-split__i "are" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "you" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "building?" cutL=0 cutR=2 by span.lp-split__w @40px
+
+✗ 414px  /portfolio/  — 5 element(s) past viewport; 6 clipped text run(s)
+    over: i [-108..297] vs 414
+    over: i [63..661] vs 414
+    over: i [34..541] vs 414
+    over: div.lp-hero__grain [-232..596] vs 414
+    over: i [-77..491] vs 414
+    clip: span.lp-split__i "Have" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "in" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: em.lp-accent "mind?" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span "WhatsApp Us" cutL=0 cutR=65 by body.lp-body @14.5px
+
+✗ 414px  /contact-us/  — 4 element(s) past viewport
+    over: i [-103..289] vs 414
+    over: i [65..656] vs 414
+    over: i [48..520] vs 414
+    over: div.lp-hero__grain [-215..613] vs 414
+
+✗ 414px  /services/agentic-ai/  — 7 element(s) past viewport; 6 clipped text run(s)
+    over: i [-103..290] vs 414
+    over: i [64..657] vs 414
+    over: i [47..522] vs 414
+    over: div.lp-hero__grain [-224..604] vs 414
+    over: div.lp-cta__glow [-22..436] vs 414
+    over: i [-30..444] vs 414
+    over: i [-106..520] vs 414
+    clip: span.lp-split__i "Envision." cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: span.lp-split__i "Empower." cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: em.lp-accent "Coding" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "Agents" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=2 by span.lp-split__w @40px
+
+✗ 480px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-105..293] vs 480
+    over: i [133..729] vs 480
+    over: i [56..545] vs 480
+    over: div.lp-hero__grain [-224..736] vs 480
+    over: div.lp-marquee__track [-122..5901] vs 480
+    over: span.lp-marquee__item [-122..126] vs 480
+    over: span.lp-marquee__item [433..771] vs 480
+    over: svg [701..742] vs 480
+    over: circle [703..741] vs 480
+    over: circle [709..736] vs 480
+    over: path [714..730] vs 480
+    over: circle [721..724] vs 480
+    clip: span.lp-marquee__item "Agentic AI" cutL=122 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=262 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=621 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=962 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1378 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1887 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2381 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2630 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=2936 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3274 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3633 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=3973 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4390 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=4899 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=5393 by div.lp-marquee @28.8px
+
+✗ 480px  /about-us/  — 12 element(s) past viewport; 14 clipped text run(s)
+    over: i [-103..289] vs 480
+    over: i [134..726] vs 480
+    over: i [63..534] vs 480
+    over: div.lp-hero__grain [-245..715] vs 480
+    over: div.lp-marquee__track [-97..6954] vs 480
+    over: span.lp-marquee__item [-97..122] vs 480
+    over: span.lp-marquee__item [122..1070] vs 480
+    over: svg [1000..1043] vs 480
+    over: circle [1002..1041] vs 480
+    over: circle [1008..1036] vs 480
+    over: path [1013..1031] vs 480
+    over: circle [1017..1021] vs 480
+    clip: em.lp-accent "Global" cutL=0 cutR=2 by span.lp-split__w @52.8px
+    clip: em.lp-accent "Impact." cutL=0 cutR=3 by span.lp-split__w @52.8px
+    clip: span.lp-marquee__item "Envision" cutL=97 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=563 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=799 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1748 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=1973 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2921 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3140 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4088 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4325 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5273 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5498 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6446 by div.lp-marquee @28.8px
+
+✗ 480px  /services/  — 5 element(s) past viewport; 6 clipped text run(s)
+    over: i [-103..289] vs 480
+    over: i [134..726] vs 480
+    over: i [62..535] vs 480
+    over: div.lp-hero__grain [-250..710] vs 480
+    over: i [-63..543] vs 480
+    clip: em.lp-accent "the" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "big" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "picture" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "are" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "you" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "building?" cutL=0 cutR=2 by span.lp-split__w @40px
+
+✗ 480px  /portfolio/  — 6 element(s) past viewport; 6 clipped text run(s)
+    over: i [-108..297] vs 480
+    over: i [133..731] vs 480
+    over: i [49..556] vs 480
+    over: div.lp-hero__grain [-269..691] vs 480
+    over: div.lp-cta__glow [-199..679] vs 480
+    over: i [-45..525] vs 480
+    clip: span.lp-split__i "Have" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "in" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: em.lp-accent "mind?" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span "WhatsApp Us" cutL=0 cutR=65 by body.lp-body @14.5px
+
+✗ 480px  /contact-us/  — 4 element(s) past viewport
+    over: i [-103..289] vs 480
+    over: i [134..726] vs 480
+    over: i [63..534] vs 480
+    over: div.lp-hero__grain [-250..710] vs 480
+
+✗ 480px  /services/agentic-ai/  — 5 element(s) past viewport; 9 clipped text run(s)
+    over: i [-103..290] vs 480
+    over: i [134..726] vs 480
+    over: i [62..536] vs 480
+    over: div.lp-hero__grain [-254..706] vs 480
+    over: i [-67..547] vs 480
+    clip: span.lp-split__i "What" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: span.lp-split__i "we" cutL=0 cutR=3 by span.lp-split__w @36.8px
+    clip: em.lp-accent "build" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: em.lp-accent "for" cutL=0 cutR=3 by span.lp-split__w @36.8px
+    clip: em.lp-accent "you" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: em.lp-accent "AI" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "Coding" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: em.lp-accent "Agents" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=2 by span.lp-split__w @40px
+
+✗ 600px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-106..294] vs 600
+    over: i [260..857] vs 600
+    over: div.lp-hero__grain [-292..908] vs 600
+    over: div.lp-marquee__track [-140..5884] vs 600
+    over: span.lp-marquee__item [-140..108] vs 600
+    over: span.lp-marquee__item [415..753] vs 600
+    over: svg [684..724] vs 600
+    over: circle [686..722] vs 600
+    over: circle [691..717] vs 600
+    over: path [696..712] vs 600
+    over: circle [704..707] vs 600
+    over: span.lp-marquee__item [753..1111] vs 600
+    clip: em.lp-accent "Big" cutL=0 cutR=2 by span.lp-split__w @54.4px
+    clip: em.lp-accent "Picture." cutL=0 cutR=3 by span.lp-split__w @54.4px
+    clip: span.lp-marquee__item "Agentic AI" cutL=140 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=124 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=482 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=823 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1240 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1749 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2242 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2491 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=2798 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3136 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3494 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=3835 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4252 by div.lp-marquee @28.8px
+
+✗ 600px  /about-us/  — 12 element(s) past viewport; 13 clipped text run(s)
+    over: i [-103..289] vs 600
+    over: i [261..852] vs 600
+    over: div.lp-hero__grain [-300..900] vs 600
+    over: div.lp-marquee__track [-92..6959] vs 600
+    over: span.lp-marquee__item [-92..127] vs 600
+    over: span.lp-marquee__item [127..1075] vs 600
+    over: svg [1005..1047] vs 600
+    over: circle [1007..1046] vs 600
+    over: circle [1013..1041] vs 600
+    over: path [1017..1036] vs 600
+    over: circle [1022..1025] vs 600
+    over: span.lp-marquee__item [1075..1312] vs 600
+    clip: em.lp-accent "Impact." cutL=0 cutR=2 by span.lp-split__w @54.4px
+    clip: span.lp-marquee__item "Envision" cutL=92 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=447 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=684 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1632 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=1857 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2805 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3025 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3973 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4210 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5158 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5383 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6331 by div.lp-marquee @28.8px
+
+✗ 600px  /services/  — 4 element(s) past viewport; 5 clipped text run(s)
+    over: i [-103..289] vs 600
+    over: i [261..853] vs 600
+    over: div.lp-hero__grain [-312..888] vs 600
+    over: i [-4..604] vs 600
+    clip: em.lp-accent "big" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "picture" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "are" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "you" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "building?" cutL=0 cutR=2 by span.lp-split__w @40px
+
+✗ 600px  /portfolio/  — 3 element(s) past viewport; 6 clipped text run(s)
+    over: i [-108..298] vs 600
+    over: i [260..858] vs 600
+    over: div.lp-hero__grain [-326..874] vs 600
+    clip: span.lp-split__i "Have" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "in" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: em.lp-accent "mind?" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span "WhatsApp Us" cutL=0 cutR=65 by body.lp-body @14.5px
+
+✗ 600px  /contact-us/  — 3 element(s) past viewport
+    over: i [-103..289] vs 600
+    over: i [261..852] vs 600
+    over: div.lp-hero__grain [-306..894] vs 600
+
+✗ 600px  /services/agentic-ai/  — 4 element(s) past viewport; 5 clipped text run(s)
+    over: i [-103..290] vs 600
+    over: i [261..853] vs 600
+    over: div.lp-hero__grain [-324..876] vs 600
+    over: i [-8..608] vs 600
+    clip: span.lp-split__i "Related" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=2 by span.lp-split__w @36.8px
+    clip: em.lp-accent "Coding" cutL=0 cutR=2 by span.lp-split__w @40px
+    clip: em.lp-accent "Agents" cutL=0 cutR=3 by span.lp-split__w @40px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=2 by span.lp-split__w @40px
+
+✗ 700px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-125..348] vs 700
+    over: i [296..1003] vs 700
+    over: div.lp-hero__grain [-336..1064] vs 700
+    over: div.lp-marquee__track [-134..5890] vs 700
+    over: span.lp-marquee__item [-134..115] vs 700
+    over: span.lp-marquee__item [421..759] vs 700
+    over: svg [690..730] vs 700
+    over: circle [692..729] vs 700
+    over: circle [697..724] vs 700
+    over: path [702..718] vs 700
+    over: circle [710..713] vs 700
+    over: span.lp-marquee__item [759..1118] vs 700
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @54.4px
+    clip: em.lp-accent "Picture." cutL=0 cutR=4 by span.lp-split__w @54.4px
+    clip: span.lp-marquee__item "Agentic AI" cutL=134 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=30 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=389 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=729 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1146 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1655 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2149 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2397 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=2704 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3042 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3401 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=3741 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4158 by div.lp-marquee @28.8px
+
+✗ 700px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-122..343] vs 700
+    over: i [298..998] vs 700
+    over: div.lp-hero__grain [-357..1043] vs 700
+    over: div.lp-marquee__track [-95..6955] vs 700
+    over: span.lp-marquee__item [-95..124] vs 700
+    over: span.lp-marquee__item [124..1072] vs 700
+    over: svg [1002..1044] vs 700
+    over: circle [1003..1042] vs 700
+    over: circle [1010..1037] vs 700
+    over: path [1014..1032] vs 700
+    over: circle [1018..1022] vs 700
+    over: span.lp-marquee__item [1072..1309] vs 700
+    clip: em.lp-accent "Global" cutL=0 cutR=2 by span.lp-split__w @54.4px
+    clip: em.lp-accent "Impact." cutL=0 cutR=3 by span.lp-split__w @54.4px
+    clip: span.lp-marquee__item "Envision" cutL=95 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=344 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=581 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1529 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=1754 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2702 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=2921 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3869 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4106 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5054 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5279 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6227 by div.lp-marquee @28.8px
+    clip: span.lp-split__i "Our" cutL=0 cutR=3 by span.lp-split__w @37.8px
+
+✗ 700px  /services/  — 5 element(s) past viewport; 10 clipped text run(s)
+    over: i [-121..342] vs 700
+    over: i [298..997] vs 700
+    over: div.lp-hero__grain [-345..1055] vs 700
+    over: div.lp-cta__glow [-19..719] vs 700
+    over: i [-2..702] vs 700
+    clip: em.lp-accent "Picture." cutL=0 cutR=2 by span.lp-split__w @54.4px
+    clip: span.lp-split__i "Which" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "part" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "of" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: em.lp-accent "the" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: em.lp-accent "big" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: em.lp-accent "picture" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "are" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "you" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "building?" cutL=0 cutR=3 by span.lp-split__w @46.2px
+
+✗ 700px  /portfolio/  — 4 element(s) past viewport; 6 clipped text run(s)
+    over: i [-128..352] vs 700
+    over: i [296..1005] vs 700
+    over: div.lp-hero__grain [-392..1008] vs 700
+    over: div.lp-cta__glow [-170..870] vs 700
+    clip: span.lp-split__i "Have" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: em.lp-accent "in" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: em.lp-accent "mind?" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span "WhatsApp Us" cutL=0 cutR=65 by body.lp-body @14.5px
+
+✗ 700px  /contact-us/  — 3 element(s) past viewport
+    over: i [-121..342] vs 700
+    over: i [298..998] vs 700
+    over: div.lp-hero__grain [-345..1055] vs 700
+
+✗ 700px  /services/agentic-ai/  — 4 element(s) past viewport; 13 clipped text run(s)
+    over: i [-122..343] vs 700
+    over: i [297..999] vs 700
+    over: div.lp-hero__grain [-378..1022] vs 700
+    over: i [-14..714] vs 700
+    clip: span.lp-split__i "Envision." cutL=0 cutR=2 by span.lp-split__w @37.8px
+    clip: span.lp-split__i "Empower." cutL=0 cutR=2 by span.lp-split__w @37.8px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=2 by span.lp-split__w @37.8px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=2 by span.lp-split__w @37.8px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "to" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "build" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "your" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: em.lp-accent "AI" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: em.lp-accent "Coding" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: em.lp-accent "Agents" cutL=0 cutR=3 by span.lp-split__w @46.2px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=3 by span.lp-split__w @46.2px
+
+✗ 768px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-126..349] vs 768
+    over: i [368..1076] vs 768
+    over: div.lp-hero__grain [-379..1157] vs 768
+    over: div.lp-marquee__track [-139..5885] vs 768
+    over: span.lp-marquee__item [-139..109] vs 768
+    over: span.lp-marquee__item [754..1112] vs 768
+    over: svg [1044..1083] vs 768
+    over: circle [1045..1082] vs 768
+    over: circle [1051..1076] vs 768
+    over: path [1056..1071] vs 768
+    over: circle [1063..1067] vs 768
+    over: span.lp-marquee__item [1112..1453] vs 768
+    clip: em.lp-accent "Big" cutL=0 cutR=2 by span.lp-split__w @35.2px
+    clip: em.lp-accent "Picture." cutL=0 cutR=3 by span.lp-split__w @35.2px
+    clip: span.lp-marquee__item "Agentic AI" cutL=139 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=315 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=656 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1073 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1582 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2076 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2324 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=2631 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=2969 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3327 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=3668 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4085 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=4594 by div.lp-marquee @28.8px
+
+✗ 768px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-122..343] vs 768
+    over: i [369..1071] vs 768
+    over: div.lp-hero__grain [-407..1129] vs 768
+    over: div.lp-marquee__track [-105..6945] vs 768
+    over: span.lp-marquee__item [-105..114] vs 768
+    over: span.lp-marquee__item [114..1062] vs 768
+    over: svg [992..1034] vs 768
+    over: circle [993..1032] vs 768
+    over: circle [1000..1027] vs 768
+    over: path [1004..1022] vs 768
+    over: circle [1009..1013] vs 768
+    over: span.lp-marquee__item [1062..1299] vs 768
+    clip: span.lp-split__i "and" cutL=0 cutR=2 by span.lp-split__w @43.776px
+    clip: em.lp-accent "Global" cutL=0 cutR=3 by span.lp-split__w @43.776px
+    clip: em.lp-accent "Impact." cutL=0 cutR=3 by span.lp-split__w @43.776px
+    clip: span.lp-marquee__item "Envision" cutL=105 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=266 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=503 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1451 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=1676 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2624 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=2843 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3791 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4028 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4976 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5201 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6149 by div.lp-marquee @28.8px
+
+✗ 768px  /services/  — 3 element(s) past viewport; 9 clipped text run(s)
+    over: i [-121..342] vs 768
+    over: i [369..1070] vs 768
+    over: div.lp-hero__grain [-384..1152] vs 768
+    clip: span.lp-split__i "Which" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: span.lp-split__i "part" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: span.lp-split__i "of" cutL=0 cutR=4 by span.lp-split__w @50.688px
+    clip: em.lp-accent "the" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: em.lp-accent "big" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: em.lp-accent "picture" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: span.lp-split__i "are" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: span.lp-split__i "you" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: span.lp-split__i "building?" cutL=0 cutR=3 by span.lp-split__w @50.688px
+
+✗ 768px  /portfolio/  — 4 element(s) past viewport; 5 clipped text run(s)
+    over: i [-129..355] vs 768
+    over: i [368..1078] vs 768
+    over: div.lp-hero__grain [-379..1157] vs 768
+    over: div.lp-cta__glow [-136..904] vs 768
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: em.lp-accent "in" cutL=0 cutR=4 by span.lp-split__w @50.688px
+    clip: em.lp-accent "mind?" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: span "WhatsApp Us" cutL=0 cutR=57 by body.lp-body @14.5px
+
+✗ 768px  /contact-us/  — 3 element(s) past viewport
+    over: i [-122..343] vs 768
+    over: i [369..1070] vs 768
+    over: div.lp-hero__grain [-399..1137] vs 768
+
+✗ 768px  /services/agentic-ai/  — 3 element(s) past viewport; 6 clipped text run(s)
+    over: i [-121..342] vs 768
+    over: i [369..1070] vs 768
+    over: div.lp-hero__grain [-384..1152] vs 768
+    clip: span.lp-split__i "your" cutL=0 cutR=2 by span.lp-split__w @50.688px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: em.lp-accent "AI" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: em.lp-accent "Coding" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: em.lp-accent "Agents" cutL=0 cutR=3 by span.lp-split__w @50.688px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=3 by span.lp-split__w @50.688px
+
+✗ 820px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-124..347] vs 820
+    over: i [423..1129] vs 820
+    over: div.lp-hero__grain [-383..1257] vs 820
+    over: div.lp-marquee__track [-120..5904] vs 820
+    over: span.lp-marquee__item [-120..128] vs 820
+    over: span.lp-marquee__item [773..1131] vs 820
+    over: svg [1061..1103] vs 820
+    over: circle [1063..1101] vs 820
+    over: circle [1069..1096] vs 820
+    over: path [1074..1091] vs 820
+    over: circle [1081..1084] vs 820
+    over: span.lp-marquee__item [1131..1472] vs 820
+    clip: em.lp-accent "the" cutL=0 cutR=3 by span.lp-split__w @35.2px
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @35.2px
+    clip: em.lp-accent "Picture." cutL=0 cutR=3 by span.lp-split__w @35.2px
+    clip: span.lp-marquee__item "Agentic AI" cutL=120 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=283 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=624 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1041 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1549 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2043 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2292 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=2599 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=2937 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3295 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=3636 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4053 by div.lp-marquee @28.8px
+
+✗ 820px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-122..343] vs 820
+    over: i [424..1126] vs 820
+    over: div.lp-hero__grain [-426..1214] vs 820
+    over: div.lp-marquee__track [-102..6949] vs 820
+    over: span.lp-marquee__item [-102..118] vs 820
+    over: span.lp-marquee__item [118..1066] vs 820
+    over: svg [995..1038] vs 820
+    over: circle [997..1036] vs 820
+    over: circle [1003..1031] vs 820
+    over: path [1008..1026] vs 820
+    over: circle [1013..1016] vs 820
+    over: span.lp-marquee__item [1066..1302] vs 820
+    clip: em.lp-accent "Global" cutL=0 cutR=2 by span.lp-split__w @46.74px
+    clip: em.lp-accent "Impact." cutL=0 cutR=3 by span.lp-split__w @46.74px
+    clip: span.lp-marquee__item "Envision" cutL=102 cutR=0 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=218 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=455 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1403 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=1628 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2576 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=2795 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3743 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=3980 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4928 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5153 by div.lp-marquee @28.8px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6101 by div.lp-marquee @28.8px
+    clip: em.lp-accent "the" cutL=0 cutR=2 by span.lp-split__w @54.12px
+
+✗ 820px  /services/  — 3 element(s) past viewport; 9 clipped text run(s)
+    over: i [-122..343] vs 820
+    over: i [424..1125] vs 820
+    over: div.lp-hero__grain [-435..1205] vs 820
+    clip: span.lp-split__i "Which" cutL=0 cutR=3 by span.lp-split__w @54.12px
+    clip: span.lp-split__i "part" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: span.lp-split__i "of" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: em.lp-accent "the" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: em.lp-accent "big" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: em.lp-accent "picture" cutL=0 cutR=3 by span.lp-split__w @54.12px
+    clip: span.lp-split__i "are" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: span.lp-split__i "you" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: span.lp-split__i "building?" cutL=0 cutR=3 by span.lp-split__w @54.12px
+
+✗ 820px  /portfolio/  — 3 element(s) past viewport; 5 clipped text run(s)
+    over: i [-127..353] vs 820
+    over: i [423..1132] vs 820
+    over: div.lp-hero__grain [-459..1181] vs 820
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=2 by span.lp-split__w @54.12px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=3 by span.lp-split__w @54.12px
+    clip: em.lp-accent "in" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: em.lp-accent "mind?" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: span "WhatsApp Us" cutL=0 cutR=57 by body.lp-body @14.5px
+
+✗ 820px  /contact-us/  — 3 element(s) past viewport
+    over: i [-121..343] vs 820
+    over: i [424..1125] vs 820
+    over: div.lp-hero__grain [-418..1222] vs 820
+
+✗ 820px  /services/agentic-ai/  — 4 element(s) past viewport; 15 clipped text run(s)
+    over: i [-121..342] vs 820
+    over: i [424..1124] vs 820
+    over: div.lp-hero__grain [-405..1235] vs 820
+    over: div.lp-cta__glow [-13..833] vs 820
+    clip: span.lp-split__i "What" cutL=0 cutR=3 by span.lp-split__w @44.28px
+    clip: span.lp-split__i "we" cutL=0 cutR=3 by span.lp-split__w @44.28px
+    clip: em.lp-accent "build" cutL=0 cutR=3 by span.lp-split__w @44.28px
+    clip: em.lp-accent "for" cutL=0 cutR=3 by span.lp-split__w @44.28px
+    clip: em.lp-accent "you" cutL=0 cutR=3 by span.lp-split__w @44.28px
+    clip: span.lp-split__i "Envision." cutL=0 cutR=3 by span.lp-split__w @44.28px
+    clip: span.lp-split__i "Empower." cutL=0 cutR=3 by span.lp-split__w @44.28px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=3 by span.lp-split__w @44.28px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=2 by span.lp-split__w @54.12px
+    clip: span.lp-split__i "to" cutL=0 cutR=3 by span.lp-split__w @54.12px
+    clip: span.lp-split__i "build" cutL=0 cutR=3 by span.lp-split__w @54.12px
+    clip: span.lp-split__i "your" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=3 by span.lp-split__w @54.12px
+    clip: em.lp-accent "AI" cutL=0 cutR=4 by span.lp-split__w @54.12px
+    clip: em.lp-accent "Coding" cutL=0 cutR=3 by span.lp-split__w @54.12px
+
+✗ 912px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-124..347] vs 912
+    over: i [521..1226] vs 912
+    over: div.lp-hero__grain [-426..1398] vs 912
+    over: div.lp-marquee__track [-133..6263] vs 912
+    over: span.lp-marquee__item [-133..127] vs 912
+    over: span.lp-marquee__item [809..1189] vs 912
+    over: svg [1119..1160] vs 912
+    over: circle [1121..1158] vs 912
+    over: circle [1126..1153] vs 912
+    over: path [1131..1148] vs 912
+    over: circle [1139..1142] vs 912
+    over: span.lp-marquee__item [1189..1548] vs 912
+    clip: span.lp-split__i "Achieve" cutL=0 cutR=2 by span.lp-split__w @35.2px
+    clip: em.lp-accent "the" cutL=0 cutR=3 by span.lp-split__w @35.2px
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @35.2px
+    clip: em.lp-accent "Picture." cutL=0 cutR=3 by span.lp-split__w @35.2px
+    clip: span.lp-marquee__item "Agentic AI" cutL=133 cutR=0 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=248 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=607 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1050 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1595 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2124 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2385 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=2709 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3067 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3446 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=3805 by div.lp-marquee @31.008px
+
+✗ 912px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-121..343] vs 912
+    over: i [521..1222] vs 912
+    over: div.lp-hero__grain [-465..1359] vs 912
+    over: div.lp-marquee__track [-99..7433] vs 912
+    over: span.lp-marquee__item [-99..129] vs 912
+    over: span.lp-marquee__item [129..1146] vs 912
+    over: svg [1076..1118] vs 912
+    over: circle [1078..1117] vs 912
+    over: circle [1084..1112] vs 912
+    over: path [1088..1107] vs 912
+    over: circle [1093..1096] vs 912
+    over: span.lp-marquee__item [1146..1396] vs 912
+    clip: em.lp-accent "Global" cutL=0 cutR=2 by span.lp-split__w @51.984px
+    clip: em.lp-accent "Impact." cutL=0 cutR=3 by span.lp-split__w @51.984px
+    clip: span.lp-marquee__item "Envision" cutL=99 cutR=0 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=206 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=456 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1473 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=1710 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2727 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=2955 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3972 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4222 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5239 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5476 by div.lp-marquee @31.008px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6493 by div.lp-marquee @31.008px
+    clip: span.lp-split__i "Our" cutL=0 cutR=3 by span.lp-split__w @49.248px
+
+✗ 912px  /services/  — 3 element(s) past viewport; 9 clipped text run(s)
+    over: i [-122..343] vs 912
+    over: i [521..1222] vs 912
+    over: div.lp-hero__grain [-474..1350] vs 912
+    clip: span.lp-split__i "Which" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "part" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "of" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: em.lp-accent "the" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: em.lp-accent "big" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: em.lp-accent "picture" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "are" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "you" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "building?" cutL=0 cutR=4 by span.lp-split__w @60.192px
+
+✗ 912px  /portfolio/  — 4 element(s) past viewport; 6 clipped text run(s)
+    over: i [-128..355] vs 912
+    over: i [520..1230] vs 912
+    over: div.lp-hero__grain [-480..1344] vs 912
+    over: div.lp-cta__glow [-23..935] vs 912
+    clip: span.lp-split__i "Have" cutL=0 cutR=3 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: em.lp-accent "in" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: em.lp-accent "mind?" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span "WhatsApp Us" cutL=0 cutR=57 by body.lp-body @14.5px
+
+✗ 912px  /contact-us/  — 3 element(s) past viewport
+    over: i [-121..343] vs 912
+    over: i [521..1222] vs 912
+    over: div.lp-hero__grain [-465..1359] vs 912
+
+✗ 912px  /services/agentic-ai/  — 3 element(s) past viewport; 15 clipped text run(s)
+    over: i [-122..343] vs 912
+    over: i [521..1223] vs 912
+    over: div.lp-hero__grain [-483..1341] vs 912
+    clip: span.lp-split__i "What" cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: span.lp-split__i "we" cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: em.lp-accent "build" cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: em.lp-accent "for" cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: em.lp-accent "you" cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: span.lp-split__i "Envision." cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: span.lp-split__i "Empower." cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: span.lp-split__i "Related" cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=3 by span.lp-split__w @49.248px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "to" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "build" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: span.lp-split__i "your" cutL=0 cutR=4 by span.lp-split__w @60.192px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=4 by span.lp-split__w @60.192px
+
+✗ 1024px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-126..355] vs 1024
+    over: i [628..1351] vs 1024
+    over: div.lp-hero__grain [-471..1577] vs 1024
+    over: div.lp-marquee__track [-145..6802] vs 1024
+    over: span.lp-marquee__item [-145..134] vs 1024
+    over: span.lp-marquee__item [873..1286] vs 1024
+    over: svg [1216..1257] vs 1024
+    over: circle [1218..1256] vs 1024
+    over: circle [1224..1250] vs 1024
+    over: path [1229..1245] vs 1024
+    over: circle [1236..1239] vs 1024
+    over: span.lp-marquee__item [1286..1677] vs 1024
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @39.424px
+    clip: em.lp-accent "Picture." cutL=0 cutR=3 by span.lp-split__w @39.424px
+    clip: span.lp-marquee__item "Agentic AI" cutL=145 cutR=0 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=233 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=625 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1108 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1702 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2276 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2555 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=2905 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3294 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3707 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=4098 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4581 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=5175 by div.lp-marquee @34.816px
+
+✗ 1024px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-124..351] vs 1024
+    over: i [629..1346] vs 1024
+    over: div.lp-hero__grain [-522..1526] vs 1024
+    over: div.lp-marquee__track [-108..8114] vs 1024
+    over: span.lp-marquee__item [-108..136] vs 1024
+    over: span.lp-marquee__item [136..1253] vs 1024
+    over: svg [1183..1225] vs 1024
+    over: circle [1184..1223] vs 1024
+    over: circle [1191..1218] vs 1024
+    over: path [1195..1213] vs 1024
+    over: circle [1199..1203] vs 1024
+    over: span.lp-marquee__item [1253..1519] vs 1024
+    clip: em.lp-accent "Global" cutL=0 cutR=2 by span.lp-split__w @58.368px
+    clip: em.lp-accent "Impact." cutL=0 cutR=3 by span.lp-split__w @58.368px
+    clip: span.lp-marquee__item "Envision" cutL=108 cutR=0 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=201 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=467 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1584 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=1834 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2951 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3195 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4312 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4579 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5695 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=5946 by div.lp-marquee @34.816px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=7062 by div.lp-marquee @34.816px
+    clip: span.lp-split__i "Our" cutL=0 cutR=4 by span.lp-split__w @55.296px
+
+✗ 1024px  /services/  — 3 element(s) past viewport; 10 clipped text run(s)
+    over: i [-124..351] vs 1024
+    over: i [629..1346] vs 1024
+    over: div.lp-hero__grain [-522..1526] vs 1024
+    clip: em.lp-accent "Picture." cutL=0 cutR=2 by span.lp-split__w @58.368px
+    clip: span.lp-split__i "Which" cutL=0 cutR=4 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "part" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "of" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: em.lp-accent "the" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: em.lp-accent "big" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: em.lp-accent "picture" cutL=0 cutR=4 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "are" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "you" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "building?" cutL=0 cutR=4 by span.lp-split__w @67.584px
+
+✗ 1024px  /portfolio/  — 3 element(s) past viewport; 6 clipped text run(s)
+    over: i [-129..361] vs 1024
+    over: i [628..1354] vs 1024
+    over: div.lp-hero__grain [-553..1495] vs 1024
+    clip: span.lp-split__i "Have" cutL=0 cutR=3 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=4 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=4 by span.lp-split__w @67.584px
+    clip: em.lp-accent "in" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: em.lp-accent "mind?" cutL=0 cutR=4 by span.lp-split__w @67.584px
+    clip: span "WhatsApp Us" cutL=0 cutR=57 by body.lp-body @14.5px
+
+✗ 1024px  /contact-us/  — 3 element(s) past viewport; 1 clipped text run(s)
+    over: i [-124..351] vs 1024
+    over: i [629..1345] vs 1024
+    over: div.lp-hero__grain [-512..1536] vs 1024
+    clip: em.lp-accent "Together." cutL=0 cutR=2 by span.lp-split__w @58.368px
+
+✗ 1024px  /services/agentic-ai/  — 3 element(s) past viewport; 12 clipped text run(s)
+    over: i [-124..351] vs 1024
+    over: i [629..1346] vs 1024
+    over: div.lp-hero__grain [-522..1526] vs 1024
+    clip: em.lp-accent "you" cutL=0 cutR=2 by span.lp-split__w @55.296px
+    clip: span.lp-split__i "Related" cutL=0 cutR=4 by span.lp-split__w @55.296px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=3 by span.lp-split__w @55.296px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=3 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "to" cutL=0 cutR=4 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "build" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "your" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=4 by span.lp-split__w @67.584px
+    clip: em.lp-accent "AI" cutL=0 cutR=5 by span.lp-split__w @67.584px
+    clip: em.lp-accent "Coding" cutL=0 cutR=4 by span.lp-split__w @67.584px
+    clip: em.lp-accent "Agents" cutL=0 cutR=4 by span.lp-split__w @67.584px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=4 by span.lp-split__w @67.584px
+
+✗ 1100px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-137..383] vs 1100
+    over: i [675..1452] vs 1100
+    over: div.lp-hero__grain [-528..1672] vs 1100
+    over: video.lp-reel__video [244..1133] vs 1100
+    over: video.lp-reel__video [262..1124] vs 1100
+    over: video.lp-reel__video [262..1124] vs 1100
+    over: video.lp-reel__video [262..1124] vs 1100
+    over: video.lp-reel__video [262..1124] vs 1100
+    over: video.lp-reel__video [262..1124] vs 1100
+    over: video.lp-reel__video [262..1124] vs 1100
+    over: div.lp-marquee__track [-160..7170] vs 1100
+    over: span.lp-marquee__item [-160..132] vs 1100
+    clip: em.lp-accent "the" cutL=0 cutR=2 by span.lp-split__w @42.35px
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @42.35px
+    clip: em.lp-accent "Picture." cutL=0 cutR=3 by span.lp-split__w @42.35px
+    clip: span.lp-marquee__item "Agentic AI" cutL=160 cutR=0 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=212 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=623 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1133 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1767 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2376 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2669 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=3035 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3442 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=3878 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=4288 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=4798 by div.lp-marquee @37.4px
+
+✗ 1100px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-134..378] vs 1100
+    over: i [675..1447] vs 1100
+    over: div.lp-hero__grain [-572..1628] vs 1100
+    over: div.lp-marquee__track [-123..8630] vs 1100
+    over: span.lp-marquee__item [-123..131] vs 1100
+    over: span.lp-marquee__item [131..1325] vs 1100
+    over: svg [1255..1297] vs 1100
+    over: circle [1256..1295] vs 1100
+    over: circle [1263..1290] vs 1100
+    over: path [1267..1285] vs 1100
+    over: circle [1272..1275] vs 1100
+    over: span.lp-marquee__item [1325..1603] vs 1100
+    clip: span.lp-split__i "Vision" cutL=0 cutR=2 by span.lp-split__w @62.7px
+    clip: span.lp-split__i "and" cutL=0 cutR=3 by span.lp-split__w @62.7px
+    clip: em.lp-accent "Global" cutL=0 cutR=4 by span.lp-split__w @62.7px
+    clip: em.lp-accent "Impact." cutL=0 cutR=4 by span.lp-split__w @62.7px
+    clip: span.lp-marquee__item "Envision" cutL=123 cutR=0 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=197 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=475 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1669 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=1932 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3126 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3380 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4574 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=4852 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6046 by div.lp-marquee @37.4px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=6309 by div.lp-marquee @37.4px
+
+✗ 1100px  /services/  — 3 element(s) past viewport; 9 clipped text run(s)
+    over: i [-134..378] vs 1100
+    over: i [675..1447] vs 1100
+    over: div.lp-hero__grain [-583..1617] vs 1100
+    clip: span.lp-split__i "Which" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: span.lp-split__i "part" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: span.lp-split__i "of" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: em.lp-accent "the" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: em.lp-accent "big" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: em.lp-accent "picture" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: span.lp-split__i "are" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: span.lp-split__i "you" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: span.lp-split__i "building?" cutL=0 cutR=4 by span.lp-split__w @72.6px
+
+✗ 1100px  /portfolio/  — 3 element(s) past viewport; 6 clipped text run(s)
+    over: i [-140..390] vs 1100
+    over: i [675..1455] vs 1100
+    over: div.lp-hero__grain [-579..1621] vs 1100
+    clip: span.lp-split__i "Have" cutL=0 cutR=4 by span.lp-split__w @72.6px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=4 by span.lp-split__w @72.6px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: em.lp-accent "in" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: em.lp-accent "mind?" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: span "WhatsApp Us" cutL=0 cutR=57 by body.lp-body @14.5px
+
+✗ 1100px  /contact-us/  — 3 element(s) past viewport; 3 clipped text run(s)
+    over: i [-133..377] vs 1100
+    over: i [675..1445] vs 1100
+    over: div.lp-hero__grain [-543..1657] vs 1100
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @62.7px
+    clip: em.lp-accent "Picture" cutL=0 cutR=3 by span.lp-split__w @62.7px
+    clip: em.lp-accent "Together." cutL=0 cutR=4 by span.lp-split__w @62.7px
+
+✗ 1100px  /services/agentic-ai/  — 4 element(s) past viewport; 7 clipped text run(s)
+    over: i [-133..377] vs 1100
+    over: i [675..1445] vs 1100
+    over: div.lp-hero__grain [-550..1650] vs 1100
+    over: div.lp-cta__glow [-11..1111] vs 1100
+    clip: span.lp-split__i "for" cutL=0 cutR=2 by span.lp-split__w @48.4px
+    clip: span.lp-split__i "Businesses" cutL=0 cutR=2 by span.lp-split__w @48.4px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=2 by span.lp-split__w @72.6px
+    clip: em.lp-accent "AI" cutL=0 cutR=3 by span.lp-split__w @72.6px
+    clip: em.lp-accent "Coding" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: em.lp-accent "Agents" cutL=0 cutR=5 by span.lp-split__w @72.6px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=4 by span.lp-split__w @72.6px
+
+✗ 1180px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-146..410] vs 1180
+    over: i [724..1557] vs 1180
+    over: div.lp-hero__grain [-559..1801] vs 1180
+    over: video.lp-reel__video [263..1215] vs 1180
+    over: video.lp-reel__video [281..1206] vs 1180
+    over: video.lp-reel__video [281..1206] vs 1180
+    over: video.lp-reel__video [281..1206] vs 1180
+    over: video.lp-reel__video [281..1206] vs 1180
+    over: video.lp-reel__video [281..1206] vs 1180
+    over: video.lp-reel__video [281..1206] vs 1180
+    over: div.lp-marquee__track [-166..7607] vs 1180
+    over: span.lp-marquee__item [-166..140] vs 1180
+    clip: span.lp-split__i "Technology" cutL=0 cutR=2 by span.lp-split__w @45.43px
+    clip: span.lp-split__i "to" cutL=0 cutR=4 by span.lp-split__w @45.43px
+    clip: span.lp-split__i "Achieve" cutL=0 cutR=4 by span.lp-split__w @45.43px
+    clip: em.lp-accent "the" cutL=0 cutR=4 by span.lp-split__w @45.43px
+    clip: em.lp-accent "Big" cutL=0 cutR=4 by span.lp-split__w @45.43px
+    clip: em.lp-accent "Picture." cutL=0 cutR=4 by span.lp-split__w @45.43px
+    clip: span.lp-marquee__item "Agentic AI" cutL=166 cutR=0 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=209 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=644 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1187 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1863 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2512 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2818 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=3203 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3636 by div.lp-marquee @40.12px
+
+✗ 1180px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-143..404] vs 1180
+    over: i [724..1551] vs 1180
+    over: div.lp-hero__grain [-602..1758] vs 1180
+    over: div.lp-marquee__track [-123..9231] vs 1180
+    over: span.lp-marquee__item [-123..144] vs 1180
+    over: span.lp-marquee__item [144..1424] vs 1180
+    over: svg [1354..1396] vs 1180
+    over: circle [1355..1394] vs 1180
+    over: circle [1362..1389] vs 1180
+    over: path [1366..1384] vs 1180
+    over: circle [1371..1374] vs 1180
+    over: span.lp-marquee__item [1424..1718] vs 1180
+    clip: span.lp-split__i "and" cutL=0 cutR=2 by span.lp-split__w @67.26px
+    clip: em.lp-accent "Global" cutL=0 cutR=3 by span.lp-split__w @67.26px
+    clip: em.lp-accent "Impact." cutL=0 cutR=4 by span.lp-split__w @67.26px
+    clip: span.lp-marquee__item "Envision" cutL=123 cutR=0 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=216 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=510 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1790 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2066 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3346 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3613 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4893 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=5187 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=6467 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=6743 by div.lp-marquee @40.12px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=8023 by div.lp-marquee @40.12px
+
+✗ 1180px  /services/  — 3 element(s) past viewport; 12 clipped text run(s)
+    over: i [-143..404] vs 1180
+    over: i [724..1551] vs 1180
+    over: div.lp-hero__grain [-590..1770] vs 1180
+    clip: em.lp-accent "the" cutL=0 cutR=2 by span.lp-split__w @67.26px
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @67.26px
+    clip: em.lp-accent "Picture." cutL=0 cutR=4 by span.lp-split__w @67.26px
+    clip: span.lp-split__i "Which" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: span.lp-split__i "part" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: span.lp-split__i "of" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: em.lp-accent "the" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: em.lp-accent "big" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: em.lp-accent "picture" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: span.lp-split__i "are" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: span.lp-split__i "you" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: span.lp-split__i "building?" cutL=0 cutR=5 by span.lp-split__w @77.88px
+
+✗ 1180px  /portfolio/  — 3 element(s) past viewport; 6 clipped text run(s)
+    over: i [-149..415] vs 1180
+    over: i [724..1560] vs 1180
+    over: div.lp-hero__grain [-625..1735] vs 1180
+    clip: span.lp-split__i "Have" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: em.lp-accent "in" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: em.lp-accent "mind?" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: span "WhatsApp Us" cutL=0 cutR=57 by body.lp-body @14.5px
+
+✗ 1180px  /contact-us/  — 3 element(s) past viewport
+    over: i [-143..405] vs 1180
+    over: i [724..1552] vs 1180
+    over: div.lp-hero__grain [-614..1746] vs 1180
+
+✗ 1180px  /services/agentic-ai/  — 3 element(s) past viewport; 15 clipped text run(s)
+    over: i [-143..404] vs 1180
+    over: i [724..1550] vs 1180
+    over: div.lp-hero__grain [-582..1778] vs 1180
+    clip: span.lp-split__i "Businesses" cutL=0 cutR=2 by span.lp-split__w @51.92px
+    clip: span.lp-split__i "What" cutL=0 cutR=4 by span.lp-split__w @63.72px
+    clip: span.lp-split__i "we" cutL=0 cutR=4 by span.lp-split__w @63.72px
+    clip: em.lp-accent "build" cutL=0 cutR=4 by span.lp-split__w @63.72px
+    clip: em.lp-accent "for" cutL=0 cutR=4 by span.lp-split__w @63.72px
+    clip: em.lp-accent "you" cutL=0 cutR=4 by span.lp-split__w @63.72px
+    clip: span.lp-split__i "Related" cutL=0 cutR=4 by span.lp-split__w @63.72px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=4 by span.lp-split__w @63.72px
+    clip: span.lp-split__i "to" cutL=0 cutR=2 by span.lp-split__w @77.88px
+    clip: span.lp-split__i "build" cutL=0 cutR=3 by span.lp-split__w @77.88px
+    clip: span.lp-split__i "your" cutL=0 cutR=3 by span.lp-split__w @77.88px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=4 by span.lp-split__w @77.88px
+    clip: em.lp-accent "AI" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: em.lp-accent "Coding" cutL=0 cutR=5 by span.lp-split__w @77.88px
+    clip: em.lp-accent "Agents" cutL=0 cutR=5 by span.lp-split__w @77.88px
+
+✗ 1280px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-160..447] vs 1280
+    over: i [785..1690] vs 1280
+    over: div.lp-hero__grain [-623..1937] vs 1280
+    over: video.lp-reel__video [283..1319] vs 1280
+    over: video.lp-reel__video [304..1308] vs 1280
+    over: video.lp-reel__video [304..1308] vs 1280
+    over: video.lp-reel__video [304..1308] vs 1280
+    over: video.lp-reel__video [304..1308] vs 1280
+    over: video.lp-reel__video [304..1308] vs 1280
+    over: video.lp-reel__video [304..1308] vs 1280
+    over: div.lp-marquee__track [-174..8128] vs 1280
+    over: span.lp-marquee__item [-174..150] vs 1280
+    clip: span.lp-split__i "Enabling" cutL=0 cutR=3 by span.lp-split__w @49.28px
+    clip: span.lp-split__i "Technology" cutL=0 cutR=3 by span.lp-split__w @49.28px
+    clip: span.lp-split__i "to" cutL=0 cutR=4 by span.lp-split__w @49.28px
+    clip: span.lp-split__i "Achieve" cutL=0 cutR=4 by span.lp-split__w @49.28px
+    clip: em.lp-accent "the" cutL=0 cutR=4 by span.lp-split__w @49.28px
+    clip: em.lp-accent "Big" cutL=0 cutR=4 by span.lp-split__w @49.28px
+    clip: em.lp-accent "Picture." cutL=0 cutR=4 by span.lp-split__w @49.28px
+    clip: span.lp-marquee__item "Agentic AI" cutL=174 cutR=0 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=204 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=666 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1248 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1971 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2668 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2992 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=3401 by div.lp-marquee @43.52px
+
+✗ 1280px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-155..438] vs 1280
+    over: i [786..1681] vs 1280
+    over: div.lp-hero__grain [-631..1929] vs 1280
+    over: div.lp-marquee__track [-122..9898] vs 1280
+    over: span.lp-marquee__item [-122..159] vs 1280
+    over: span.lp-marquee__item [159..1536] vs 1280
+    over: svg [1466..1508] vs 1280
+    over: circle [1467..1506] vs 1280
+    over: circle [1474..1501] vs 1280
+    over: path [1478..1496] vs 1280
+    over: circle [1482..1485] vs 1280
+    over: span.lp-marquee__item [1536..1845] vs 1280
+    clip: span.lp-split__i "Between" cutL=0 cutR=2 by span.lp-split__w @72.96px
+    clip: span.lp-split__i "Your" cutL=0 cutR=3 by span.lp-split__w @72.96px
+    clip: span.lp-split__i "Vision" cutL=0 cutR=4 by span.lp-split__w @72.96px
+    clip: span.lp-split__i "and" cutL=0 cutR=5 by span.lp-split__w @72.96px
+    clip: em.lp-accent "Global" cutL=0 cutR=5 by span.lp-split__w @72.96px
+    clip: em.lp-accent "Impact." cutL=0 cutR=5 by span.lp-split__w @72.96px
+    clip: span.lp-marquee__item "Envision" cutL=122 cutR=0 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=228 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=537 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1914 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2203 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3580 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3861 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5238 by div.lp-marquee @43.52px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=5546 by div.lp-marquee @43.52px
+
+✗ 1280px  /services/  — 3 element(s) past viewport; 12 clipped text run(s)
+    over: i [-155..439] vs 1280
+    over: i [786..1683] vs 1280
+    over: div.lp-hero__grain [-666..1894] vs 1280
+    clip: em.lp-accent "the" cutL=0 cutR=2 by span.lp-split__w @72.96px
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @72.96px
+    clip: em.lp-accent "Picture." cutL=0 cutR=4 by span.lp-split__w @72.96px
+    clip: span.lp-split__i "Which" cutL=0 cutR=5 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "part" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "of" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: em.lp-accent "the" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: em.lp-accent "big" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: em.lp-accent "picture" cutL=0 cutR=5 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "are" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "you" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "building?" cutL=0 cutR=5 by span.lp-split__w @84.48px
+
+✗ 1280px  /portfolio/  — 3 element(s) past viewport; 6 clipped text run(s)
+    over: i [-161..450] vs 1280
+    over: i [785..1692] vs 1280
+    over: div.lp-hero__grain [-678..1882] vs 1280
+    clip: span.lp-split__i "Have" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=5 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=5 by span.lp-split__w @84.48px
+    clip: em.lp-accent "in" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: em.lp-accent "mind?" cutL=0 cutR=5 by span.lp-split__w @84.48px
+    clip: span "WhatsApp Us" cutL=0 cutR=57 by body.lp-body @14.5px
+
+✗ 1280px  /contact-us/  — 3 element(s) past viewport; 4 clipped text run(s)
+    over: i [-155..438] vs 1280
+    over: i [786..1682] vs 1280
+    over: div.lp-hero__grain [-640..1920] vs 1280
+    clip: em.lp-accent "Together." cutL=0 cutR=3 by span.lp-split__w @72.96px
+    clip: span.lp-split__i "Request" cutL=0 cutR=3 by span.lp-split__w @46.08px
+    clip: span.lp-split__i "Free" cutL=0 cutR=3 by span.lp-split__w @46.08px
+    clip: em.lp-accent "Consultation" cutL=0 cutR=3 by span.lp-split__w @46.08px
+
+✗ 1280px  /services/agentic-ai/  — 4 element(s) past viewport; 15 clipped text run(s)
+    over: i [-156..440] vs 1280
+    over: i [786..1684] vs 1280
+    over: div.lp-hero__grain [-678..1882] vs 1280
+    over: div.lp-cta__glow [-2..1282] vs 1280
+    clip: span.lp-split__i "What" cutL=0 cutR=5 by span.lp-split__w @69.12px
+    clip: span.lp-split__i "we" cutL=0 cutR=5 by span.lp-split__w @69.12px
+    clip: em.lp-accent "build" cutL=0 cutR=5 by span.lp-split__w @69.12px
+    clip: em.lp-accent "for" cutL=0 cutR=5 by span.lp-split__w @69.12px
+    clip: em.lp-accent "you" cutL=0 cutR=5 by span.lp-split__w @69.12px
+    clip: span.lp-split__i "Envision." cutL=0 cutR=4 by span.lp-split__w @69.12px
+    clip: span.lp-split__i "Empower." cutL=0 cutR=4 by span.lp-split__w @69.12px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=4 by span.lp-split__w @69.12px
+    clip: span.lp-split__i "Related" cutL=0 cutR=3 by span.lp-split__w @69.12px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=3 by span.lp-split__w @69.12px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=5 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "to" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "build" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: span.lp-split__i "your" cutL=0 cutR=6 by span.lp-split__w @84.48px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=5 by span.lp-split__w @84.48px
+
+✗ 1366px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-169..475] vs 1366
+    over: i [838..1802] vs 1366
+    over: div.lp-hero__grain [-637..2095] vs 1366
+    over: video.lp-reel__video [305..1406] vs 1366
+    over: video.lp-reel__video [325..1396] vs 1366
+    over: video.lp-reel__video [325..1396] vs 1366
+    over: video.lp-reel__video [325..1396] vs 1366
+    over: video.lp-reel__video [325..1396] vs 1366
+    over: video.lp-reel__video [325..1396] vs 1366
+    over: video.lp-reel__video [325..1396] vs 1366
+    over: div.lp-marquee__track [-182..8559] vs 1366
+    over: span.lp-marquee__item [-182..158] vs 1366
+    clip: span.lp-split__i "Creating" cutL=0 cutR=2 by span.lp-split__w @52.591px
+    clip: span.lp-split__i "Enabling" cutL=0 cutR=4 by span.lp-split__w @52.591px
+    clip: span.lp-split__i "Technology" cutL=0 cutR=4 by span.lp-split__w @52.591px
+    clip: span.lp-split__i "to" cutL=0 cutR=5 by span.lp-split__w @52.591px
+    clip: span.lp-split__i "Achieve" cutL=0 cutR=4 by span.lp-split__w @52.591px
+    clip: em.lp-accent "the" cutL=0 cutR=4 by span.lp-split__w @52.591px
+    clip: em.lp-accent "Big" cutL=0 cutR=4 by span.lp-split__w @52.591px
+    clip: em.lp-accent "Picture." cutL=0 cutR=4 by span.lp-split__w @52.591px
+    clip: span.lp-marquee__item "Agentic AI" cutL=182 cutR=0 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=197 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=685 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1297 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=2060 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2794 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=3134 by div.lp-marquee @46.444px
+
+✗ 1366px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-165..468] vs 1366
+    over: i [839..1795] vs 1366
+    over: div.lp-hero__grain [-674..2058] vs 1366
+    over: div.lp-marquee__track [-131..10474] vs 1366
+    over: span.lp-marquee__item [-131..162] vs 1366
+    over: span.lp-marquee__item [162..1623] vs 1366
+    over: svg [1553..1595] vs 1366
+    over: circle [1555..1593] vs 1366
+    over: circle [1561..1588] vs 1366
+    over: path [1565..1583] vs 1366
+    over: circle [1569..1573] vs 1366
+    over: span.lp-marquee__item [1623..1947] vs 1366
+    clip: span.lp-split__i "Your" cutL=0 cutR=2 by span.lp-split__w @77.862px
+    clip: span.lp-split__i "Vision" cutL=0 cutR=3 by span.lp-split__w @77.862px
+    clip: span.lp-split__i "and" cutL=0 cutR=4 by span.lp-split__w @77.862px
+    clip: em.lp-accent "Global" cutL=0 cutR=5 by span.lp-split__w @77.862px
+    clip: em.lp-accent "Impact." cutL=0 cutR=5 by span.lp-split__w @77.862px
+    clip: span.lp-marquee__item "Envision" cutL=131 cutR=0 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=229 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=553 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2014 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2317 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3778 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=4070 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5531 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=5855 by div.lp-marquee @46.444px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=7316 by div.lp-marquee @46.444px
+
+✗ 1366px  /services/  — 3 element(s) past viewport; 15 clipped text run(s)
+    over: i [-166..468] vs 1366
+    over: i [838..1795] vs 1366
+    over: div.lp-hero__grain [-674..2058] vs 1366
+    clip: span.lp-split__i "Technology" cutL=0 cutR=2 by span.lp-split__w @77.862px
+    clip: span.lp-split__i "Enabled" cutL=0 cutR=3 by span.lp-split__w @77.862px
+    clip: span.lp-split__i "for" cutL=0 cutR=4 by span.lp-split__w @77.862px
+    clip: em.lp-accent "the" cutL=0 cutR=5 by span.lp-split__w @77.862px
+    clip: em.lp-accent "Big" cutL=0 cutR=5 by span.lp-split__w @77.862px
+    clip: em.lp-accent "Picture." cutL=0 cutR=5 by span.lp-split__w @77.862px
+    clip: span.lp-split__i "Which" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "part" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "of" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: em.lp-accent "the" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: em.lp-accent "big" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: em.lp-accent "picture" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "are" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "you" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "building?" cutL=0 cutR=6 by span.lp-split__w @90.156px
+
+✗ 1366px  /portfolio/  — 3 element(s) past viewport; 6 clipped text run(s)
+    over: i [-172..480] vs 1366
+    over: i [838..1806] vs 1366
+    over: div.lp-hero__grain [-724..2008] vs 1366
+    clip: span.lp-split__i "Have" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=5 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: em.lp-accent "in" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: em.lp-accent "mind?" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: span "WhatsApp Us" cutL=0 cutR=57 by body.lp-body @14.5px
+
+✗ 1366px  /contact-us/  — 3 element(s) past viewport; 4 clipped text run(s)
+    over: i [-166..468] vs 1366
+    over: i [839..1795] vs 1366
+    over: div.lp-hero__grain [-683..2049] vs 1366
+    clip: em.lp-accent "Together." cutL=0 cutR=2 by span.lp-split__w @77.862px
+    clip: span.lp-split__i "Request" cutL=0 cutR=3 by span.lp-split__w @49.176px
+    clip: span.lp-split__i "Free" cutL=0 cutR=3 by span.lp-split__w @49.176px
+    clip: em.lp-accent "Consultation" cutL=0 cutR=3 by span.lp-split__w @49.176px
+
+✗ 1366px  /services/agentic-ai/  — 4 element(s) past viewport; 11 clipped text run(s)
+    over: i [-166..468] vs 1366
+    over: i [838..1796] vs 1366
+    over: div.lp-hero__grain [-697..2035] vs 1366
+    over: div.lp-cta__glow [-27..1393] vs 1366
+    clip: span.lp-split__i "Envision." cutL=0 cutR=5 by span.lp-split__w @73.764px
+    clip: span.lp-split__i "Empower." cutL=0 cutR=4 by span.lp-split__w @73.764px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=4 by span.lp-split__w @73.764px
+    clip: span.lp-split__i "to" cutL=0 cutR=3 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "build" cutL=0 cutR=3 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "your" cutL=0 cutR=4 by span.lp-split__w @90.156px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=5 by span.lp-split__w @90.156px
+    clip: em.lp-accent "AI" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: em.lp-accent "Coding" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: em.lp-accent "Agents" cutL=0 cutR=6 by span.lp-split__w @90.156px
+    clip: span.lp-split__i "initiative?" cutL=0 cutR=5 by span.lp-split__w @90.156px
+
+✗ 1440px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-178..500] vs 1440
+    over: i [883..1900] vs 1440
+    over: div.lp-hero__grain [-672..2208] vs 1440
+    over: video.lp-reel__video [321..1483] vs 1440
+    over: video.lp-reel__video [342..1472] vs 1440
+    over: video.lp-reel__video [342..1472] vs 1440
+    over: video.lp-reel__video [342..1472] vs 1440
+    over: video.lp-reel__video [342..1472] vs 1440
+    over: video.lp-reel__video [342..1472] vs 1440
+    over: video.lp-reel__video [342..1472] vs 1440
+    over: div.lp-marquee__track [-197..8954] vs 1440
+    over: span.lp-marquee__item [-197..156] vs 1440
+    clip: span.lp-split__i "Creating" cutL=0 cutR=2 by span.lp-split__w @55.44px
+    clip: span.lp-split__i "Enabling" cutL=0 cutR=4 by span.lp-split__w @55.44px
+    clip: span.lp-split__i "Technology" cutL=0 cutR=4 by span.lp-split__w @55.44px
+    clip: span.lp-split__i "to" cutL=0 cutR=5 by span.lp-split__w @55.44px
+    clip: span.lp-split__i "Achieve" cutL=0 cutR=4 by span.lp-split__w @55.44px
+    clip: em.lp-accent "the" cutL=0 cutR=5 by span.lp-split__w @55.44px
+    clip: em.lp-accent "Big" cutL=0 cutR=5 by span.lp-split__w @55.44px
+    clip: em.lp-accent "Picture." cutL=0 cutR=4 by span.lp-split__w @55.44px
+    clip: span.lp-marquee__item "Agentic AI" cutL=197 cutR=0 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=185 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=694 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1337 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=2138 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2910 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=3263 by div.lp-marquee @48.96px
+
+✗ 1440px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-175..493] vs 1440
+    over: i [884..1893] vs 1440
+    over: div.lp-hero__grain [-734..2146] vs 1440
+    over: div.lp-marquee__track [-149..10997] vs 1440
+    over: span.lp-marquee__item [-149..155] vs 1440
+    over: span.lp-marquee__item [155..1695] vs 1440
+    over: svg [1625..1667] vs 1440
+    over: circle [1626..1665] vs 1440
+    over: circle [1633..1660] vs 1440
+    over: path [1637..1655] vs 1440
+    over: circle [1641..1645] vs 1440
+    over: span.lp-marquee__item [1695..2030] vs 1440
+    clip: span.lp-split__i "Between" cutL=0 cutR=2 by span.lp-split__w @82.08px
+    clip: span.lp-split__i "Your" cutL=0 cutR=3 by span.lp-split__w @82.08px
+    clip: span.lp-split__i "Vision" cutL=0 cutR=4 by span.lp-split__w @82.08px
+    clip: span.lp-split__i "and" cutL=0 cutR=5 by span.lp-split__w @82.08px
+    clip: em.lp-accent "Global" cutL=0 cutR=5 by span.lp-split__w @82.08px
+    clip: em.lp-accent "Impact." cutL=0 cutR=5 by span.lp-split__w @82.08px
+    clip: span.lp-marquee__item "Envision" cutL=149 cutR=0 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=227 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=562 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2102 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2417 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3956 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=4261 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5800 by div.lp-marquee @48.96px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=6136 by div.lp-marquee @48.96px
+
+✗ 1440px  /services/  — 3 element(s) past viewport; 13 clipped text run(s)
+    over: i [-175..494] vs 1440
+    over: i [884..1894] vs 1440
+    over: div.lp-hero__grain [-749..2131] vs 1440
+    clip: span.lp-split__i "for" cutL=0 cutR=3 by span.lp-split__w @82.08px
+    clip: em.lp-accent "the" cutL=0 cutR=4 by span.lp-split__w @82.08px
+    clip: em.lp-accent "Big" cutL=0 cutR=5 by span.lp-split__w @82.08px
+    clip: em.lp-accent "Picture." cutL=0 cutR=5 by span.lp-split__w @82.08px
+    clip: span.lp-split__i "Which" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "part" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "of" cutL=0 cutR=7 by span.lp-split__w @95.04px
+    clip: em.lp-accent "the" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: em.lp-accent "big" cutL=0 cutR=7 by span.lp-split__w @95.04px
+    clip: em.lp-accent "picture" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "are" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "you" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "building?" cutL=0 cutR=6 by span.lp-split__w @95.04px
+
+✗ 1440px  /portfolio/  — 4 element(s) past viewport; 6 clipped text run(s)
+    over: i [-187..519] vs 1440
+    over: i [883..1907] vs 1440
+    over: div.lp-hero__grain [-691..2189] vs 1440
+    over: div.lp-cta__glow [-29..1469] vs 1440
+    clip: span.lp-split__i "Have" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: em.lp-accent "in" cutL=0 cutR=7 by span.lp-split__w @95.04px
+    clip: em.lp-accent "mind?" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span "WhatsApp Us" cutL=0 cutR=57 by body.lp-body @14.5px
+
+✗ 1440px  /contact-us/  — 3 element(s) past viewport; 6 clipped text run(s)
+    over: i [-175..493] vs 1440
+    over: i [884..1892] vs 1440
+    over: div.lp-hero__grain [-720..2160] vs 1440
+    clip: span.lp-split__i "Let’s" cutL=0 cutR=3 by span.lp-split__w @82.08px
+    clip: span.lp-split__i "Envision" cutL=0 cutR=4 by span.lp-split__w @82.08px
+    clip: span.lp-split__i "Your" cutL=0 cutR=5 by span.lp-split__w @82.08px
+    clip: em.lp-accent "Big" cutL=0 cutR=5 by span.lp-split__w @82.08px
+    clip: em.lp-accent "Picture" cutL=0 cutR=5 by span.lp-split__w @82.08px
+    clip: em.lp-accent "Together." cutL=0 cutR=5 by span.lp-split__w @82.08px
+
+✗ 1440px  /services/agentic-ai/  — 3 element(s) past viewport; 15 clipped text run(s)
+    over: i [-174..493] vs 1440
+    over: i [884..1891] vs 1440
+    over: div.lp-hero__grain [-710..2170] vs 1440
+    clip: span.lp-split__i "Businesses" cutL=0 cutR=2 by span.lp-split__w @63.36px
+    clip: span.lp-split__i "What" cutL=0 cutR=5 by span.lp-split__w @77.76px
+    clip: span.lp-split__i "we" cutL=0 cutR=5 by span.lp-split__w @77.76px
+    clip: em.lp-accent "build" cutL=0 cutR=5 by span.lp-split__w @77.76px
+    clip: em.lp-accent "for" cutL=0 cutR=5 by span.lp-split__w @77.76px
+    clip: em.lp-accent "you" cutL=0 cutR=5 by span.lp-split__w @77.76px
+    clip: span.lp-split__i "Envision." cutL=0 cutR=4 by span.lp-split__w @77.76px
+    clip: span.lp-split__i "Empower." cutL=0 cutR=4 by span.lp-split__w @77.76px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=5 by span.lp-split__w @77.76px
+    clip: span.lp-split__i "Related" cutL=0 cutR=5 by span.lp-split__w @77.76px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=5 by span.lp-split__w @77.76px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "to" cutL=0 cutR=7 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "build" cutL=0 cutR=6 by span.lp-split__w @95.04px
+    clip: span.lp-split__i "your" cutL=0 cutR=6 by span.lp-split__w @95.04px
+
+✗ 1512px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-186..524] vs 1512
+    over: i [928..1994] vs 1512
+    over: div.lp-hero__grain [-721..2303] vs 1512
+    over: video.lp-reel__video [339..1556] vs 1512
+    over: video.lp-reel__video [360..1546] vs 1512
+    over: video.lp-reel__video [360..1546] vs 1512
+    over: video.lp-reel__video [360..1546] vs 1512
+    over: video.lp-reel__video [360..1546] vs 1512
+    over: video.lp-reel__video [360..1546] vs 1512
+    over: video.lp-reel__video [360..1546] vs 1512
+    over: div.lp-marquee__track [-194..9268] vs 1512
+    over: span.lp-marquee__item [-194..169] vs 1512
+    clip: span.lp-split__i "Creating" cutL=0 cutR=3 by span.lp-split__w @58.212px
+    clip: span.lp-split__i "Enabling" cutL=1 cutR=5 by span.lp-split__w @58.212px
+    clip: span.lp-split__i "Technology" cutL=1 cutR=4 by span.lp-split__w @58.212px
+    clip: span.lp-split__i "to" cutL=1 cutR=5 by span.lp-split__w @58.212px
+    clip: span.lp-split__i "Achieve" cutL=1 cutR=5 by span.lp-split__w @58.212px
+    clip: em.lp-accent "the" cutL=1 cutR=5 by span.lp-split__w @58.212px
+    clip: em.lp-accent "Big" cutL=1 cutR=5 by span.lp-split__w @58.212px
+    clip: em.lp-accent "Picture." cutL=1 cutR=5 by span.lp-split__w @58.212px
+    clip: span.lp-marquee__item "Agentic AI" cutL=194 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=178 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=704 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1369 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=2197 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2997 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=3359 by div.lp-marquee @51.2px
+
+✗ 1512px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-183..518] vs 1512
+    over: i [928..1987] vs 1512
+    over: div.lp-hero__grain [-756..2268] vs 1512
+    over: div.lp-marquee__track [-150..11397] vs 1512
+    over: span.lp-marquee__item [-150..162] vs 1512
+    over: span.lp-marquee__item [162..1759] vs 1512
+    over: svg [1689..1731] vs 1512
+    over: circle [1690..1729] vs 1512
+    over: circle [1697..1724] vs 1512
+    over: path [1701..1719] vs 1512
+    over: circle [1705..1709] vs 1512
+    over: span.lp-marquee__item [1759..2107] vs 1512
+    clip: span.lp-split__i "Your" cutL=0 cutR=2 by span.lp-split__w @86.184px
+    clip: span.lp-split__i "Vision" cutL=0 cutR=3 by span.lp-split__w @86.184px
+    clip: span.lp-split__i "and" cutL=0 cutR=4 by span.lp-split__w @86.184px
+    clip: em.lp-accent "Global" cutL=0 cutR=5 by span.lp-split__w @86.184px
+    clip: em.lp-accent "Impact." cutL=0 cutR=5 by span.lp-split__w @86.184px
+    clip: span.lp-marquee__item "Envision" cutL=150 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=219 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=567 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2163 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2487 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4084 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=4396 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5993 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=6341 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=7937 by div.lp-marquee @51.2px
+
+✗ 1512px  /services/  — 3 element(s) past viewport; 10 clipped text run(s)
+    over: i [-183..518] vs 1512
+    over: i [928..1987] vs 1512
+    over: div.lp-hero__grain [-756..2268] vs 1512
+    clip: em.lp-accent "Picture." cutL=0 cutR=2 by span.lp-split__w @86.184px
+    clip: span.lp-split__i "Which" cutL=0 cutR=6 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "part" cutL=0 cutR=7 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "of" cutL=0 cutR=7 by span.lp-split__w @99.792px
+    clip: em.lp-accent "the" cutL=0 cutR=7 by span.lp-split__w @99.792px
+    clip: em.lp-accent "big" cutL=0 cutR=7 by span.lp-split__w @99.792px
+    clip: em.lp-accent "picture" cutL=0 cutR=6 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "are" cutL=0 cutR=7 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "you" cutL=0 cutR=7 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "building?" cutL=0 cutR=6 by span.lp-split__w @99.792px
+
+✗ 1512px  /portfolio/  — 3 element(s) past viewport; 6 clipped text run(s)
+    over: i [-186..523] vs 1512
+    over: i [928..1993] vs 1512
+    over: div.lp-hero__grain [-771..2253] vs 1512
+    clip: span.lp-split__i "Have" cutL=0 cutR=7 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=6 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=6 by span.lp-split__w @99.792px
+    clip: em.lp-accent "in" cutL=0 cutR=7 by span.lp-split__w @99.792px
+    clip: em.lp-accent "mind?" cutL=0 cutR=6 by span.lp-split__w @99.792px
+    clip: span "WhatsApp Us" cutL=0 cutR=41 by body.lp-body @14.5px
+
+✗ 1512px  /contact-us/  — 3 element(s) past viewport; 5 clipped text run(s)
+    over: i [-183..517] vs 1512
+    over: i [928..1985] vs 1512
+    over: div.lp-hero__grain [-736..2288] vs 1512
+    clip: span.lp-split__i "Envision" cutL=0 cutR=2 by span.lp-split__w @86.184px
+    clip: span.lp-split__i "Your" cutL=0 cutR=3 by span.lp-split__w @86.184px
+    clip: em.lp-accent "Big" cutL=0 cutR=4 by span.lp-split__w @86.184px
+    clip: em.lp-accent "Picture" cutL=0 cutR=5 by span.lp-split__w @86.184px
+    clip: em.lp-accent "Together." cutL=0 cutR=5 by span.lp-split__w @86.184px
+
+✗ 1512px  /services/agentic-ai/  — 3 element(s) past viewport; 15 clipped text run(s)
+    over: i [-183..518] vs 1512
+    over: i [928..1987] vs 1512
+    over: div.lp-hero__grain [-746..2278] vs 1512
+    clip: span.lp-split__i "for" cutL=0 cutR=3 by span.lp-split__w @66.528px
+    clip: span.lp-split__i "Businesses" cutL=0 cutR=3 by span.lp-split__w @66.528px
+    clip: span.lp-split__i "What" cutL=0 cutR=5 by span.lp-split__w @81.648px
+    clip: span.lp-split__i "we" cutL=0 cutR=6 by span.lp-split__w @81.648px
+    clip: em.lp-accent "build" cutL=0 cutR=5 by span.lp-split__w @81.648px
+    clip: em.lp-accent "for" cutL=0 cutR=6 by span.lp-split__w @81.648px
+    clip: em.lp-accent "you" cutL=0 cutR=6 by span.lp-split__w @81.648px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=2 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "to" cutL=0 cutR=3 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "build" cutL=0 cutR=4 by span.lp-split__w @99.792px
+    clip: span.lp-split__i "your" cutL=0 cutR=5 by span.lp-split__w @99.792px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=6 by span.lp-split__w @99.792px
+    clip: em.lp-accent "AI" cutL=0 cutR=7 by span.lp-split__w @99.792px
+    clip: em.lp-accent "Coding" cutL=0 cutR=6 by span.lp-split__w @99.792px
+    clip: em.lp-accent "Agents" cutL=0 cutR=6 by span.lp-split__w @99.792px
+
+✗ 1600px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-196..552] vs 1600
+    over: i [982..2108] vs 1600
+    over: div.lp-hero__grain [-843..2357] vs 1600
+    over: video.lp-reel__video [361..1644] vs 1600
+    over: video.lp-reel__video [380..1636] vs 1600
+    over: video.lp-reel__video [380..1636] vs 1600
+    over: video.lp-reel__video [380..1636] vs 1600
+    over: video.lp-reel__video [380..1636] vs 1600
+    over: video.lp-reel__video [380..1636] vs 1600
+    over: video.lp-reel__video [380..1636] vs 1600
+    over: div.lp-marquee__track [-171..9291] vs 1600
+    over: span.lp-marquee__item [-171..192] vs 1600
+    clip: span.lp-split__i "Achieve" cutL=0 cutR=2 by span.lp-split__w @61.6px
+    clip: em.lp-accent "the" cutL=0 cutR=3 by span.lp-split__w @61.6px
+    clip: em.lp-accent "Big" cutL=1 cutR=4 by span.lp-split__w @61.6px
+    clip: em.lp-accent "Picture." cutL=1 cutR=5 by span.lp-split__w @61.6px
+    clip: span.lp-marquee__item "Agentic AI" cutL=171 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=113 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=640 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1305 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=2133 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2932 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=3295 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=3760 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=4284 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=4844 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=5371 by div.lp-marquee @51.2px
+
+✗ 1600px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-194..548] vs 1600
+    over: i [982..2103] vs 1600
+    over: div.lp-hero__grain [-800..2400] vs 1600
+    over: div.lp-marquee__track [-148..11399] vs 1600
+    over: span.lp-marquee__item [-148..164] vs 1600
+    over: span.lp-marquee__item [164..1761] vs 1600
+    over: svg [1691..1733] vs 1600
+    over: circle [1692..1731] vs 1600
+    over: circle [1699..1726] vs 1600
+    over: path [1703..1721] vs 1600
+    over: circle [1707..1711] vs 1600
+    over: span.lp-marquee__item [1761..2109] vs 1600
+    clip: span.lp-split__i "Vision" cutL=0 cutR=2 by span.lp-split__w @91.2px
+    clip: span.lp-split__i "and" cutL=0 cutR=3 by span.lp-split__w @91.2px
+    clip: em.lp-accent "Global" cutL=0 cutR=4 by span.lp-split__w @91.2px
+    clip: em.lp-accent "Impact." cutL=0 cutR=5 by span.lp-split__w @91.2px
+    clip: span.lp-marquee__item "Envision" cutL=148 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=133 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=481 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=2077 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2401 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3998 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=4310 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5907 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=6255 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=7851 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=8175 by div.lp-marquee @51.2px
+
+✗ 1600px  /services/  — 3 element(s) past viewport; 11 clipped text run(s)
+    over: i [-194..548] vs 1600
+    over: i [982..2103] vs 1600
+    over: div.lp-hero__grain [-816..2384] vs 1600
+    clip: em.lp-accent "Picture." cutL=0 cutR=2 by span.lp-split__w @91.2px
+    clip: span.lp-split__i "Which" cutL=0 cutR=6 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "part" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "of" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: em.lp-accent "the" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: em.lp-accent "big" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: em.lp-accent "picture" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "are" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "you" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "building?" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+
+✗ 1600px  /portfolio/  — 3 element(s) past viewport; 7 clipped text run(s)
+    over: i [-197..554] vs 1600
+    over: i [982..2110] vs 1600
+    over: div.lp-hero__grain [-763..2437] vs 1600
+    clip: span.lp-split__i "Have" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=6 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: em.lp-accent "in" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: em.lp-accent "mind?" cutL=0 cutR=7 by span.lp-split__w @105.6px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+    clip: span "WhatsApp Us" cutL=0 cutR=49 by body.lp-body @14.5px
+
+✗ 1600px  /contact-us/  — 3 element(s) past viewport; 5 clipped text run(s)
+    over: i [-194..547] vs 1600
+    over: i [982..2101] vs 1600
+    over: div.lp-hero__grain [-779..2421] vs 1600
+    clip: em.lp-accent "Together." cutL=0 cutR=3 by span.lp-split__w @91.2px
+    clip: span.lp-split__i "Request" cutL=0 cutR=3 by span.lp-split__w @54.4px
+    clip: span.lp-split__i "Free" cutL=0 cutR=4 by span.lp-split__w @54.4px
+    clip: em.lp-accent "Consultation" cutL=0 cutR=3 by span.lp-split__w @54.4px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+
+✗ 1600px  /services/agentic-ai/  — 3 element(s) past viewport; 15 clipped text run(s)
+    over: i [-194..547] vs 1600
+    over: i [982..2101] vs 1600
+    over: div.lp-hero__grain [-779..2421] vs 1600
+    clip: span.lp-split__i "for" cutL=0 cutR=3 by span.lp-split__w @70.4px
+    clip: span.lp-split__i "Businesses" cutL=0 cutR=3 by span.lp-split__w @70.4px
+    clip: span.lp-split__i "What" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "we" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "build" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "for" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "you" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=2 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Related" cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=3 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "to" cutL=0 cutR=4 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "build" cutL=0 cutR=5 by span.lp-split__w @105.6px
+    clip: span.lp-split__i "your" cutL=0 cutR=6 by span.lp-split__w @105.6px
+    clip: em.lp-accent "Agentic" cutL=0 cutR=6 by span.lp-split__w @105.6px
+
+✗ 1728px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-211..594] vs 1728
+    over: i [1060..2274] vs 1728
+    over: div.lp-hero__grain [-933..2523] vs 1728
+    over: video.lp-reel__video [456..1771] vs 1728
+    over: video.lp-reel__video [471..1765] vs 1728
+    over: video.lp-reel__video [471..1765] vs 1728
+    over: video.lp-reel__video [471..1765] vs 1728
+    over: video.lp-reel__video [471..1765] vs 1728
+    over: video.lp-reel__video [471..1765] vs 1728
+    over: video.lp-reel__video [471..1765] vs 1728
+    over: div.lp-marquee__track [-148..9314] vs 1728
+    over: span.lp-marquee__item [-148..215] vs 1728
+    clip: span.lp-split__i "to" cutL=0 cutR=2 by span.lp-split__w @62.4px
+    clip: span.lp-split__i "Achieve" cutL=0 cutR=3 by span.lp-split__w @62.4px
+    clip: em.lp-accent "the" cutL=0 cutR=4 by span.lp-split__w @62.4px
+    clip: em.lp-accent "Big" cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: em.lp-accent "Picture." cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: span.lp-marquee__item "Agentic AI" cutL=148 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=8 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=535 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=1200 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=2028 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2827 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=3190 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=3655 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=4179 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=4739 by div.lp-marquee @51.2px
+
+✗ 1728px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-209..592] vs 1728
+    over: i [1061..2270] vs 1728
+    over: div.lp-hero__grain [-864..2592] vs 1728
+    over: div.lp-marquee__track [-146..11401] vs 1728
+    over: span.lp-marquee__item [-146..166] vs 1728
+    over: span.lp-marquee__item [166..1763] vs 1728
+    over: svg [1693..1735] vs 1728
+    over: circle [1694..1733] vs 1728
+    over: span.lp-marquee__item [1763..2111] vs 1728
+    over: svg [2041..2083] vs 1728
+    over: circle [2043..2081] vs 1728
+    over: circle [2049..2076] vs 1728
+    clip: span.lp-split__i "Your" cutL=0 cutR=2 by span.lp-split__w @96px
+    clip: span.lp-split__i "Vision" cutL=0 cutR=3 by span.lp-split__w @96px
+    clip: span.lp-split__i "and" cutL=0 cutR=4 by span.lp-split__w @96px
+    clip: em.lp-accent "Global" cutL=0 cutR=5 by span.lp-split__w @96px
+    clip: em.lp-accent "Impact." cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-marquee__item "Envision" cutL=146 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=7 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=355 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1951 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2275 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3871 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=4184 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5781 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=6129 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=7725 by div.lp-marquee @51.2px
+
+✗ 1728px  /services/  — 3 element(s) past viewport; 13 clipped text run(s)
+    over: i [-209..591] vs 1728
+    over: i [1061..2270] vs 1728
+    over: div.lp-hero__grain [-852..2604] vs 1728
+    clip: em.lp-accent "the" cutL=0 cutR=2 by span.lp-split__w @96px
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @96px
+    clip: em.lp-accent "Picture." cutL=0 cutR=4 by span.lp-split__w @96px
+    clip: span.lp-split__i "Which" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "part" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "of" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "the" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "big" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "picture" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "are" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "you" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "building?" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+
+✗ 1728px  /portfolio/  — 4 element(s) past viewport; 7 clipped text run(s)
+    over: i [-213..598] vs 1728
+    over: i [1060..2279] vs 1728
+    over: div.lp-hero__grain [-824..2632] vs 1728
+    over: div.lp-cta__glow [-3..1731] vs 1728
+    clip: span.lp-split__i "Have" cutL=0 cutR=4 by span.lp-split__w @112px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=6 by span.lp-split__w @112px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: em.lp-accent "in" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "mind?" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+    clip: span "WhatsApp Us" cutL=0 cutR=50 by body.lp-body @14.5px
+
+✗ 1728px  /contact-us/  — 3 element(s) past viewport; 5 clipped text run(s)
+    over: i [-209..591] vs 1728
+    over: i [1061..2270] vs 1728
+    over: div.lp-hero__grain [-852..2604] vs 1728
+    clip: span.lp-split__i "Your" cutL=0 cutR=2 by span.lp-split__w @96px
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @96px
+    clip: em.lp-accent "Picture" cutL=0 cutR=4 by span.lp-split__w @96px
+    clip: em.lp-accent "Together." cutL=0 cutR=5 by span.lp-split__w @96px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+
+✗ 1728px  /services/agentic-ai/  — 4 element(s) past viewport; 15 clipped text run(s)
+    over: i [-209..591] vs 1728
+    over: i [1061..2270] vs 1728
+    over: div.lp-hero__grain [-852..2604] vs 1728
+    over: div.lp-cta__glow [-9..1737] vs 1728
+    clip: span.lp-split__i "Systems" cutL=0 cutR=3 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "for" cutL=0 cutR=4 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "Businesses" cutL=0 cutR=4 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "What" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "we" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "build" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "for" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "you" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Envision." cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Empower." cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=3 by span.lp-split__w @112px
+    clip: span.lp-split__i "to" cutL=0 cutR=4 by span.lp-split__w @112px
+    clip: span.lp-split__i "build" cutL=0 cutR=5 by span.lp-split__w @112px
+    clip: span.lp-split__i "your" cutL=0 cutR=7 by span.lp-split__w @112px
+
+✗ 1920px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-235..662] vs 1920
+    over: i [1178..2529] vs 1920
+    over: div.lp-hero__grain [-1043..2797] vs 1920
+    over: video.lp-reel__video [645..1965] vs 1920
+    over: video.lp-reel__video [663..1957] vs 1920
+    over: video.lp-reel__video [663..1957] vs 1920
+    over: video.lp-reel__video [663..1957] vs 1920
+    over: video.lp-reel__video [663..1957] vs 1920
+    over: video.lp-reel__video [663..1957] vs 1920
+    over: video.lp-reel__video [663..1957] vs 1920
+    over: div.lp-marquee__track [-166..9296] vs 1920
+    over: span.lp-marquee__item [-166..197] vs 1920
+    clip: span.lp-split__i "to" cutL=0 cutR=2 by span.lp-split__w @62.4px
+    clip: span.lp-split__i "Achieve" cutL=0 cutR=3 by span.lp-split__w @62.4px
+    clip: em.lp-accent "the" cutL=0 cutR=4 by span.lp-split__w @62.4px
+    clip: em.lp-accent "Big" cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: em.lp-accent "Picture." cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: span.lp-marquee__item "Agentic AI" cutL=166 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=325 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=990 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1818 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=2617 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2980 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=3445 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3969 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Image Processing" cutL=0 cutR=4529 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Remote Sensing" cutL=0 cutR=5056 by div.lp-marquee @51.2px
+
+✗ 1920px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-233..657] vs 1920
+    over: i [1179..2523] vs 1920
+    over: div.lp-hero__grain [-947..2893] vs 1920
+    over: div.lp-marquee__track [-144..11403] vs 1920
+    over: span.lp-marquee__item [-144..168] vs 1920
+    over: span.lp-marquee__item [1765..2113] vs 1920
+    over: svg [2043..2085] vs 1920
+    over: circle [2045..2083] vs 1920
+    over: circle [2051..2078] vs 1920
+    over: path [2055..2074] vs 1920
+    over: circle [2059..2063] vs 1920
+    over: span.lp-marquee__item [2113..3709] vs 1920
+    clip: span.lp-split__i "Your" cutL=0 cutR=3 by span.lp-split__w @96px
+    clip: span.lp-split__i "Vision" cutL=0 cutR=4 by span.lp-split__w @96px
+    clip: span.lp-split__i "and" cutL=0 cutR=5 by span.lp-split__w @96px
+    clip: em.lp-accent "Global" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: em.lp-accent "Impact." cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-marquee__item "Envision" cutL=144 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=165 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1761 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=2085 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3681 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3994 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=5591 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=5939 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=7535 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=7859 by div.lp-marquee @51.2px
+
+✗ 1920px  /services/  — 3 element(s) past viewport; 12 clipped text run(s)
+    over: i [-233..658] vs 1920
+    over: i [1179..2523] vs 1920
+    over: div.lp-hero__grain [-960..2880] vs 1920
+    clip: em.lp-accent "Big" cutL=0 cutR=2 by span.lp-split__w @96px
+    clip: em.lp-accent "Picture." cutL=0 cutR=3 by span.lp-split__w @96px
+    clip: span.lp-split__i "Which" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "part" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "of" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "the" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "big" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "picture" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "are" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "you" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "building?" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+
+✗ 1920px  /portfolio/  — 3 element(s) past viewport; 7 clipped text run(s)
+    over: i [-238..668] vs 1920
+    over: i [1178..2534] vs 1920
+    over: div.lp-hero__grain [-909..2931] vs 1920
+    clip: span.lp-split__i "Have" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: em.lp-accent "in" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "mind?" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+    clip: span "WhatsApp Us" cutL=0 cutR=56 by body.lp-body @14.5px
+
+✗ 1920px  /contact-us/  — 3 element(s) past viewport; 4 clipped text run(s)
+    over: i [-233..657] vs 1920
+    over: i [1179..2522] vs 1920
+    over: div.lp-hero__grain [-947..2893] vs 1920
+    clip: em.lp-accent "Big" cutL=0 cutR=3 by span.lp-split__w @96px
+    clip: em.lp-accent "Picture" cutL=0 cutR=4 by span.lp-split__w @96px
+    clip: em.lp-accent "Together." cutL=0 cutR=5 by span.lp-split__w @96px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+
+✗ 1920px  /services/agentic-ai/  — 3 element(s) past viewport; 15 clipped text run(s)
+    over: i [-233..657] vs 1920
+    over: i [1179..2523] vs 1920
+    over: div.lp-hero__grain [-960..2880] vs 1920
+    clip: span.lp-split__i "Multi-Agent" cutL=0 cutR=2 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "Systems" cutL=0 cutR=3 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "for" cutL=0 cutR=4 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "Businesses" cutL=0 cutR=4 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "What" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "we" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "build" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "for" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "you" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=2 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Related" cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=6 by span.lp-split__w @112px
+    clip: span.lp-split__i "to" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "build" cutL=0 cutR=8 by span.lp-split__w @112px
+
+✗ 2560px  /  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-316..887] vs 2560
+    over: i [1571..3376] vs 2560
+    over: div.lp-hero__grain [-1220..3900] vs 2560
+    over: video.lp-reel__video [1281..2607] vs 2560
+    over: video.lp-reel__video [1303..2597] vs 2560
+    over: video.lp-reel__video [1303..2597] vs 2560
+    over: video.lp-reel__video [1303..2597] vs 2560
+    over: video.lp-reel__video [1303..2597] vs 2560
+    over: video.lp-reel__video [1303..2597] vs 2560
+    over: video.lp-reel__video [1303..2597] vs 2560
+    over: div.lp-marquee__track [-182..9279] vs 2560
+    over: span.lp-marquee__item [-182..180] vs 2560
+    clip: span.lp-split__i "Creating" cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: span.lp-split__i "Enabling" cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: span.lp-split__i "Technology" cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: span.lp-split__i "to" cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: span.lp-split__i "Achieve" cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: em.lp-accent "the" cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: em.lp-accent "Big" cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: em.lp-accent "Picture." cutL=1 cutR=5 by span.lp-split__w @62.4px
+    clip: span.lp-marquee__item "Agentic AI" cutL=182 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "E-Learning Simulators" cutL=0 cutR=333 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Large-Scale 3D Visualization" cutL=0 cutR=1161 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Proprietary Digital Solutions" cutL=0 cutR=1960 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Agentic AI" cutL=0 cutR=2323 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "AI Automation" cutL=0 cutR=2788 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Computer Vision" cutL=0 cutR=3312 by div.lp-marquee @51.2px
+
+✗ 2560px  /about-us/  — 12 element(s) past viewport; 15 clipped text run(s)
+    over: i [-309..874] vs 2560
+    over: i [1572..3358] vs 2560
+    over: div.lp-hero__grain [-1195..3925] vs 2560
+    over: div.lp-marquee__track [-108..11439] vs 2560
+    over: span.lp-marquee__item [-108..204] vs 2560
+    over: span.lp-marquee__item [2149..3745] vs 2560
+    over: svg [3676..3717] vs 2560
+    over: circle [3678..3715] vs 2560
+    over: circle [3684..3710] vs 2560
+    over: path [3688..3706] vs 2560
+    over: circle [3691..3694] vs 2560
+    over: span.lp-marquee__item [3745..4069] vs 2560
+    clip: span.lp-split__i "The" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-split__i "Link" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-split__i "Between" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-split__i "Your" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-split__i "Vision" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-split__i "and" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: em.lp-accent "Global" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: em.lp-accent "Impact." cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-marquee__item "Envision" cutL=108 cutR=0 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=1157 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Evaluate" cutL=0 cutR=1480 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=3077 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Envision" cutL=0 cutR=3390 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Creating and enabling technology to achiev" cutL=0 cutR=4986 by div.lp-marquee @51.2px
+    clip: span.lp-marquee__item "Empower" cutL=0 cutR=5334 by div.lp-marquee @51.2px
+
+✗ 2560px  /services/  — 3 element(s) past viewport; 15 clipped text run(s)
+    over: i [-309..874] vs 2560
+    over: i [1572..3358] vs 2560
+    over: div.lp-hero__grain [-1195..3925] vs 2560
+    clip: span.lp-split__i "Technology" cutL=0 cutR=5 by span.lp-split__w @96px
+    clip: span.lp-split__i "Enabled" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-split__i "for" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: em.lp-accent "the" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: em.lp-accent "Big" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: em.lp-accent "Picture." cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-split__i "Which" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "part" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "of" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "the" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "big" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "picture" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "are" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "you" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: span.lp-split__i "building?" cutL=0 cutR=7 by span.lp-split__w @112px
+
+✗ 2560px  /portfolio/  — 3 element(s) past viewport; 7 clipped text run(s)
+    over: i [-317..890] vs 2560
+    over: i [1571..3378] vs 2560
+    over: div.lp-hero__grain [-1212..3908] vs 2560
+    clip: span.lp-split__i "Have" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "big-picture" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span.lp-split__i "initiative" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: em.lp-accent "in" cutL=0 cutR=8 by span.lp-split__w @112px
+    clip: em.lp-accent "mind?" cutL=0 cutR=7 by span.lp-split__w @112px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+    clip: span "WhatsApp Us" cutL=0 cutR=56 by body.lp-body @14.5px
+
+✗ 2560px  /contact-us/  — 3 element(s) past viewport; 9 clipped text run(s)
+    over: i [-310..875] vs 2560
+    over: i [1572..3361] vs 2560
+    over: div.lp-hero__grain [-1246..3874] vs 2560
+    clip: span.lp-split__i "Let’s" cutL=0 cutR=2 by span.lp-split__w @96px
+    clip: span.lp-split__i "Envision" cutL=0 cutR=3 by span.lp-split__w @96px
+    clip: span.lp-split__i "Your" cutL=0 cutR=4 by span.lp-split__w @96px
+    clip: em.lp-accent "Big" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: em.lp-accent "Picture" cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: em.lp-accent "Together." cutL=0 cutR=6 by span.lp-split__w @96px
+    clip: span.lp-split__i "Free" cutL=0 cutR=3 by span.lp-split__w @54.4px
+    clip: em.lp-accent "Consultation" cutL=0 cutR=3 by span.lp-split__w @54.4px
+    clip: span "Linchpin" cutL=0 cutR=75 by div.lp-footer__word @336px
+
+✗ 2560px  /services/agentic-ai/  — 4 element(s) past viewport; 15 clipped text run(s)
+    over: i [-309..874] vs 2560
+    over: i [1572..3359] vs 2560
+    over: div.lp-hero__grain [-1212..3908] vs 2560
+    over: div.lp-cta__glow [-35..2595] vs 2560
+    clip: span.lp-split__i "Multi-Agent" cutL=0 cutR=3 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "Systems" cutL=0 cutR=4 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "for" cutL=0 cutR=5 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "Businesses" cutL=0 cutR=4 by span.lp-split__w @73.6px
+    clip: span.lp-split__i "What" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "we" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "build" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "for" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: em.lp-accent "you" cutL=0 cutR=6 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Envision." cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Empower." cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: em.lp-accent "Evaluate." cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Related" cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: em.lp-accent "capabilities" cutL=0 cutR=5 by span.lp-split__w @86.4px
+    clip: span.lp-split__i "Ready" cutL=0 cutR=7 by span.lp-split__w @112px
+
+0/126 route/width combinations clean.

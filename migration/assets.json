@@ -1,0 +1,638 @@
+{
+  "https://linchpinglobal.net/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css?ver=4.40": {
+    "status": "saved",
+    "local": "/legacy-assets/4674f5c8223c5e6d64f36a9a90058f01.css",
+    "bytes": 3020,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/header-footer-elementor/inc/widgets-css/frontend.css?ver=2.8.8": {
+    "status": "saved",
+    "local": "/legacy-assets/d3eacd3622c555d96fbb4f7c1cee9136.css",
+    "bytes": 83015,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/mystickymenu/dist/css/mystickymenu-front.css?ver=2.9.0": {
+    "status": "saved",
+    "local": "/legacy-assets/e03266dc69a603963b4396234abf3aab.css",
+    "bytes": 17890,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/header-footer-elementor/assets/css/header-footer-elementor.css?ver=2.8.8": {
+    "status": "saved",
+    "local": "/legacy-assets/0c0130bab01efc043e323701d0872198.css",
+    "bytes": 776,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1790091337": {
+    "status": "saved",
+    "local": "/legacy-assets/bbbe0592cf69871c80802f7ce0aac450.css",
+    "bytes": 54840,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/post-25.css?ver=1790091337": {
+    "status": "saved",
+    "local": "/legacy-assets/39c0c2602c90f4488e835ec4a18ba928.css",
+    "bytes": 1373,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/0b2d5b6fd619f394f6fbef0105843343.css",
+    "bytes": 4258,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInLeft.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/aa4f2a9b525b7003255e8d7dd5a26d50.css",
+    "bytes": 137,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/1891c035bbd92c4a4c5b6d7b571c6fbc.css",
+    "bytes": 214,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/css/widget-counter.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/8bdfa9fc80c99e37bacd031eab8232db.css",
+    "bytes": 753,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInRight.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/3c044a6d8e98b1d1a689a4b1a16670c4.css",
+    "bytes": 139,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInUp.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/6a971d033d34cce524afc091b2c1c338.css",
+    "bytes": 130,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInDown.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/2e984cedfb563a7dd837fef7aaf7e2be.css",
+    "bytes": 137,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/8bf7db74df0352f88525a0a25e2a8a16.css",
+    "bytes": 560,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/custom-widget-image-box.min.css?ver=1790091337": {
+    "status": "saved",
+    "local": "/legacy-assets/3e978865e6618b3aa282b1ee40cb7cf6.css",
+    "bytes": 1657,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/custom-widget-icon-list.min.css?ver=1790091337": {
+    "status": "saved",
+    "local": "/legacy-assets/2ef5f0baacacb6dcf1561e7071f5f995.css",
+    "bytes": 10281,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/custom-widget-toggle.min.css?ver=1790091337": {
+    "status": "saved",
+    "local": "/legacy-assets/d768f28084baadc7518b85e394076d4e.css",
+    "bytes": 1547,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/8c60cece6c4daf16bdf2d8748da84a7a.css",
+    "bytes": 1793,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/Rectangle-2.png": {
+    "status": "saved",
+    "local": "/legacy-assets/5b331b48152b44760fd74799ee8f20f9.png",
+    "bytes": 11155,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/hGnZmM.jpg": {
+    "status": "saved",
+    "local": "/legacy-assets/b3d6ccab16450a323659de209c20fa85.jpg",
+    "bytes": 28460,
+    "contentType": "image/jpeg"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/Linchpin.png": {
+    "status": "saved",
+    "local": "/legacy-assets/d6709b9d69ff36e7571a3ef318b3168d.png",
+    "bytes": 59826,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/post-30.css?ver=1790091338": {
+    "status": "saved",
+    "local": "/legacy-assets/8367d4aecb8489c29644951e63483057.css",
+    "bytes": 65685,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/post-23.css?ver=1790091338": {
+    "status": "saved",
+    "local": "/legacy-assets/72a7cdcc8a195e89f394ba1c19025e59.css",
+    "bytes": 13460,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/post-360.css?ver=1790091338": {
+    "status": "saved",
+    "local": "/legacy-assets/052aff6fdb1dd61a4dc03c00357acc51.css",
+    "bytes": 7909,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.9": {
+    "status": "saved",
+    "local": "/legacy-assets/5503f7dce473cb25a095b0390a9841c1.css",
+    "bytes": 5496,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.9": {
+    "status": "saved",
+    "local": "/legacy-assets/27792b974fef60494e2502217d0ecb00.css",
+    "bytes": 5097,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.9": {
+    "status": "saved",
+    "local": "/legacy-assets/d90ebbcdf02ac337726c727bc1cff502.css",
+    "bytes": 7182,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot?5.50.0": {
+    "status": "saved",
+    "local": "/legacy-assets/a9d324d9b93ba713637ff97f6142dcc6.eot",
+    "bytes": 238020,
+    "contentType": "application/vnd.ms-fontobject"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.50.0": {
+    "status": "saved",
+    "local": "/legacy-assets/745b9e3492dea71381465a72081cf7c8.woff2",
+    "bytes": 106500,
+    "contentType": "font/woff2"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff?5.50.0": {
+    "status": "saved",
+    "local": "/legacy-assets/b3d9ef54e152295c485d89d62a3501b2.woff",
+    "bytes": 131128,
+    "contentType": "application/font-woff"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf?5.50.0": {
+    "status": "saved",
+    "local": "/legacy-assets/df749373c7f2ec84185eaa528def87f6.ttf",
+    "bytes": 237860,
+    "contentType": "application/x-font-ttf"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg?5.50.0": {
+    "status": "saved",
+    "local": "/legacy-assets/3de4df8d1c87cb3dd9686698c2088dd8.svg",
+    "bytes": 365614,
+    "contentType": "image/svg+xml"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.34.0": {
+    "status": "saved",
+    "local": "/legacy-assets/c5ae0db69d255311abd8cee1820da1d9.css",
+    "bytes": 22138,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.24.3": {
+    "status": "saved",
+    "local": "/legacy-assets/1db5e679e2afefb21080cac2d7f5d0d4.css",
+    "bytes": 10255,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0": {
+    "status": "saved",
+    "local": "/legacy-assets/ce63c74c121991c03624a9c3bb3fd6f2.css",
+    "bytes": 5110,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot": {
+    "status": "saved",
+    "local": "/legacy-assets/bbeaaf8c23463c176d0ab97da0aa00cc.eot",
+    "bytes": 151556,
+    "contentType": "application/vnd.ms-fontobject"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot?": {
+    "status": "saved",
+    "local": "/legacy-assets/10b084403243bf9550082e8baaaf8feb.eot",
+    "bytes": 151556,
+    "contentType": "application/vnd.ms-fontobject"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/eb38ab5b1e72bc06e37f45be02806df4.woff2",
+    "bytes": 81612,
+    "contentType": "font/woff2"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff": {
+    "status": "saved",
+    "local": "/legacy-assets/ebf56364d39cf9f5cece28af1e653e12.woff",
+    "bytes": 97804,
+    "contentType": "application/font-woff"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf": {
+    "status": "saved",
+    "local": "/legacy-assets/0dd39073386d172ca54569e01fb39955.ttf",
+    "bytes": 151368,
+    "contentType": "application/x-font-ttf"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg": {
+    "status": "saved",
+    "local": "/legacy-assets/ce57fe7262778145aba9893aaef77de1.svg",
+    "bytes": 749223,
+    "contentType": "image/svg+xml"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3": {
+    "status": "saved",
+    "local": "/legacy-assets/d315024b6ca1a81299777b53e897f430.css",
+    "bytes": 863,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3": {
+    "status": "saved",
+    "local": "/legacy-assets/a83713fecb93c8fa7286b84e6037008c.css",
+    "bytes": 72184,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot": {
+    "status": "saved",
+    "local": "/legacy-assets/8e63c83bd260b3bb270b6ebd36d4d560.eot",
+    "bytes": 203030,
+    "contentType": "application/vnd.ms-fontobject"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot?": {
+    "status": "saved",
+    "local": "/legacy-assets/cb94fa0f5f1b02ff57cb7b7c4fd6bead.eot",
+    "bytes": 203030,
+    "contentType": "application/vnd.ms-fontobject"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/a58c07ee0ce6caccd7857e1a108352cd.woff2",
+    "bytes": 78196,
+    "contentType": "font/woff2"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff": {
+    "status": "saved",
+    "local": "/legacy-assets/1a4867881f8b79ecc9ff2984e8370c93.woff",
+    "bytes": 101652,
+    "contentType": "application/font-woff"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf": {
+    "status": "saved",
+    "local": "/legacy-assets/bf567fe29461fa23ec7cc1f5726b7de9.ttf",
+    "bytes": 202744,
+    "contentType": "application/x-font-ttf"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg": {
+    "status": "saved",
+    "local": "/legacy-assets/c362463961c8bd5e69d3c8cd652004dd.svg",
+    "bytes": 918991,
+    "contentType": "image/svg+xml"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3": {
+    "status": "saved",
+    "local": "/legacy-assets/1035a28c26a962153b9e96ee40f87724.css",
+    "bytes": 864,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/image-6-1-1-2.png": {
+    "status": "saved",
+    "local": "/legacy-assets/c476398b57d671b28fd7dfb50cc5ec95.png",
+    "bytes": 3659,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/logo.gif": {
+    "status": "saved",
+    "local": "/legacy-assets/06518362f25677540c6cbef18fe97055.gif",
+    "bytes": 3130093,
+    "contentType": "image/gif"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/KuFKTf.png": {
+    "status": "saved",
+    "local": "/legacy-assets/c03edea6efb34d6f0a17075cfe27cfb7.png",
+    "bytes": 64395,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/yCeqFX.png": {
+    "status": "saved",
+    "local": "/legacy-assets/f9250006a7ab1d37535b28299f3b6476.png",
+    "bytes": 20865,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/11.mp4": {
+    "status": "saved",
+    "local": "/legacy-assets/bb62cf547a554dbd77d07e2100b38fd0.mp4",
+    "bytes": 2825710,
+    "contentType": "video/mp4"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/Stats.png": {
+    "status": "saved",
+    "local": "/legacy-assets/aa1dcaa18ae9df63b0fd9fa010b266ed.png",
+    "bytes": 33670,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/Icon-1.png": {
+    "status": "saved",
+    "local": "/legacy-assets/cf6446643850969313e8a3e43f5362fe.png",
+    "bytes": 2054,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/Icon.png": {
+    "status": "saved",
+    "local": "/legacy-assets/7180bd3ec1b7b8f848fef1519bfb720e.png",
+    "bytes": 1992,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/TZQExg.png": {
+    "status": "saved",
+    "local": "/legacy-assets/9ce5985b570adc17d6a8242c4c10cbd9.png",
+    "bytes": 2287,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/Icon-2.png": {
+    "status": "saved",
+    "local": "/legacy-assets/dae7c6e7e467f07a14e0a6bfb47e17e3.png",
+    "bytes": 1713,
+    "contentType": "image/png"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/homepage-min.jpg": {
+    "status": "saved",
+    "local": "/legacy-assets/549832ee0d7dbf3a9dbba258fb3c589d.jpg",
+    "bytes": 33364,
+    "contentType": "image/jpeg"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/homepage-min-283x300.jpg": {
+    "status": "saved",
+    "local": "/legacy-assets/c8afc2c89a95cf0431dc0da632c32b12.jpg",
+    "bytes": 21431,
+    "contentType": "image/jpeg"
+  },
+  "https://linchpinglobal.net/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.1.4": {
+    "status": "saved",
+    "local": "/legacy-assets/e18e899d7f57a0fce95bc00c1323b282.css",
+    "bytes": 5110,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/custom-apple-webkit.min.css?ver=1790091337": {
+    "status": "saved",
+    "local": "/legacy-assets/9b4f2d709191ac13307e70b4bb5cd1ed.css",
+    "bytes": 6713,
+    "contentType": "text/css"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkC3kaWzU.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/dfd8b7aab6b3acd64ac3b8565cdc2ccd.woff2",
+    "bytes": 40480,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkAnkaWzU.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/f8cea1c91bebd15191f0aeb31d561c53.woff2",
+    "bytes": 25464,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkCnkaWzU.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/c533d38667ad6ca0ee7cad574bbbab9d.woff2",
+    "bytes": 4452,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBXkaWzU.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/dc677a748c1249c7f9001922cea834ad.woff2",
+    "bytes": 18780,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkenkaWzU.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/45ca9602a5c24138167cbd99c4bcc185.woff2",
+    "bytes": 45184,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkaHkaWzU.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/b30e90ae6d753877e2c1a23d76cf9873.woff2",
+    "bytes": 22440,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkCXkaWzU.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/0437a9930e5e5b2a2debc51dbe408539.woff2",
+    "bytes": 15344,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkCHkaWzU.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/63a1866c47027dc239ce12dc5898bcaa.woff2",
+    "bytes": 31820,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBnka.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/c97752dd1e64825457ce78a53a24d3dd.woff2",
+    "bytes": 47208,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBGEe.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/78e4260aaa9498dc0fc5ab20b9bbf4d3.woff2",
+    "bytes": 36652,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/000fec62282349e8b4ef8f64b4cd5007.woff2",
+    "bytes": 23664,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBGEe.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/b1014ee1bc15a515262e6f53215b32b5.woff2",
+    "bytes": 4348,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBGEe.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/cfdf6f20d497ac43dbea3c59b7c9ed7a.woff2",
+    "bytes": 17624,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBGEe.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/cf69d4bd86681ac6b08280c9b3f51186.woff2",
+    "bytes": 41348,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/f24f53f8e279cd03f183e0d2b7b23e59.woff2",
+    "bytes": 20556,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3OUBGEe.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/ce075ab86dc1c623078bad90e2722bc6.woff2",
+    "bytes": 14340,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBGEe.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/4e54fc361061b452afd8ddea947943bf.woff2",
+    "bytes": 29392,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/890de452eac592c62afc274f0df641ff.woff2",
+    "bytes": 43136,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap": {
+    "status": "saved",
+    "local": "/legacy-assets/8dbc24682e1150a6185a86432c21f89d.css",
+    "bytes": 95364,
+    "contentType": "text/css; charset=utf-8"
+  },
+  "https://fonts.gstatic.com/s/robotoslab/v36/BngMUXZYTXPIvIBgJJSb6ufA5qW54A.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/dc1cf3d20a78fa782c5ae1c507b65196.woff2",
+    "bytes": 32340,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/robotoslab/v36/BngMUXZYTXPIvIBgJJSb6ufJ5qW54A.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/d4918cc0ffd8ecab24087f2724947619.woff2",
+    "bytes": 21420,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/robotoslab/v36/BngMUXZYTXPIvIBgJJSb6ufB5qW54A.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/781a3a3600b6d0d68f1432fa4b7cd5ac.woff2",
+    "bytes": 2224,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/robotoslab/v36/BngMUXZYTXPIvIBgJJSb6ufO5qW54A.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/0f292467dd5667197a1a80053b9c1d04.woff2",
+    "bytes": 14856,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/robotoslab/v36/BngMUXZYTXPIvIBgJJSb6ufC5qW54A.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/92c9e622d5f8681d756408f8875e22ed.woff2",
+    "bytes": 9980,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/robotoslab/v36/BngMUXZYTXPIvIBgJJSb6ufD5qW54A.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/5aeab3ebadffca8b8037c25456ef8c5c.woff2",
+    "bytes": 21188,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/robotoslab/v36/BngMUXZYTXPIvIBgJJSb6ufN5qU.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/eb4a903836593fb9cf1a900135851c11.woff2",
+    "bytes": 34236,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap": {
+    "status": "saved",
+    "local": "/legacy-assets/4ae34f319c318aa26f1bdee961ce354c.css",
+    "bytes": 20880,
+    "contentType": "text/css; charset=utf-8"
+  },
+  "https://fonts.gstatic.com/s/dmsans/v17/rP2Wp2ywxg089UriCZaSExd86J3t9jz86MvyyKK58VXh.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/152b1a5588a39a5327261fc1187a4cd2.woff2",
+    "bytes": 20808,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/dmsans/v17/rP2Wp2ywxg089UriCZaSExd86J3t9jz86MvyyKy58Q.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/05e5abf04b21bc373cf38eb8a510da6a.woff2",
+    "bytes": 39712,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/3bfe4586eb9a33ecd5eacd056e9cd5dd.woff2",
+    "bytes": 18228,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2": {
+    "status": "saved",
+    "local": "/legacy-assets/713ca32c3c8b2ada804cf0e849ae5d62.woff2",
+    "bytes": 36932,
+    "contentType": "font/woff2"
+  },
+  "https://fonts.googleapis.com/css?family=DM+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap": {
+    "status": "saved",
+    "local": "/legacy-assets/23ea013a9a1da05ba5f26ef0d1dae912.css",
+    "bytes": 14580,
+    "contentType": "text/css; charset=utf-8"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/822x1065-1-resize.jpg": {
+    "status": "saved",
+    "local": "/legacy-assets/e6494e1597b2f1fa94c16107daff6878.jpg",
+    "bytes": 84368,
+    "contentType": "image/jpeg"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/post-875.css?ver=1790246983": {
+    "status": "saved",
+    "local": "/legacy-assets/ce0d77ffafa324094cc7ec001389ae04.css",
+    "bytes": 30902,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/487x546.jpg": {
+    "status": "saved",
+    "local": "/legacy-assets/b2401b41fbfd39d174d3da254ed6a1bf.jpg",
+    "bytes": 32931,
+    "contentType": "image/jpeg"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/760x805.jpg": {
+    "status": "saved",
+    "local": "/legacy-assets/3307e9ee63ffb28155354d8947ae6135.jpg",
+    "bytes": 89751,
+    "contentType": "image/jpeg"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/servicepage.jpg": {
+    "status": "saved",
+    "local": "/legacy-assets/5cb80700b7ed7e736c893322e409a755.jpg",
+    "bytes": 97919,
+    "contentType": "image/jpeg"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/post-688.css?ver=1790099900": {
+    "status": "saved",
+    "local": "/legacy-assets/461cf787368d74a137e63f781b057692.css",
+    "bytes": 38982,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/dQrdqy.jpg": {
+    "status": "saved",
+    "local": "/legacy-assets/434d2825dcf0d8d2c59f1b3be8b38966.jpg",
+    "bytes": 62726,
+    "contentType": "image/jpeg"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/post-1440.css?ver=1790136900": {
+    "status": "saved",
+    "local": "/legacy-assets/b906bdda1cd83e5937430fa9615cfa6d.css",
+    "bytes": 22116,
+    "contentType": "text/css"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/2025/09/822x1065-resize.jpg": {
+    "status": "saved",
+    "local": "/legacy-assets/130c95a658b41f6da22accb19caa3981.jpg",
+    "bytes": 96195,
+    "contentType": "image/jpeg"
+  },
+  "https://linchpinglobal.net/wp-content/uploads/elementor/css/post-861.css?ver=1790152199": {
+    "status": "saved",
+    "local": "/legacy-assets/84ce8ddc1e0232d79b3cbefc72f71418.css",
+    "bytes": 11231,
+    "contentType": "text/css"
+  }
+}

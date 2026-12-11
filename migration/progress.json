@@ -1,0 +1,460 @@
+{
+  "source": "https://linchpinglobal.net/",
+  "phase": "responsive-viewability-verified-portfolio-blue-mall-added",
+  "contentModernization": {
+    "status": "implemented-local-review-required",
+    "source": "docs/WEBSITE-CONTENT-MASTER.md",
+    "progress": "docs/CONTENT-MIGRATION-PROGRESS.md",
+    "decisions": "docs/CONTENT-DECISIONS.md",
+    "review": "docs/CONTENT-REVIEW.md",
+    "verification": "migration/evidence/site-verification-content-v3/report.json",
+    "routeViewportChecks": "15/15 passed",
+    "build": "passed",
+    "typecheck": "passed",
+    "unitTests": "4/4 passed",
+    "productionStatus": "not pushed or deployed"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "status": "imported",
+      "snapshot": "migration/snapshots/home.json",
+      "issues": [],
+      "legacyScripts": 24,
+      "visualStatus": "comparison-recorded-review-required",
+      "referenceScreenshots": "captured",
+      "comparison": "migration/evidence/home/comparison-v03/report.json",
+      "baselineComparison": "migration/evidence/home/comparison/report.json",
+      "nativeInteractionPatch": {
+        "version": "0.2",
+        "implemented": [
+          "entrance reveals and animations",
+          "four counters",
+          "toggle controls",
+          "mobile navigation",
+          "WhatsApp link",
+          "video playback setup",
+          "sticky header approximation"
+        ],
+        "verification": "v0.3 passed all three browser viewport suites in supplied evidence",
+        "newsletter": "Source widget empty; no form fabricated"
+      },
+      "fontLocalization": {
+        "resolved": [],
+        "failures": [],
+        "checkedAt": "2026-12-04T10:55:14.116Z"
+      },
+      "lastMeasuredVisual": {
+        "desktop": {
+          "initialDifferencePercent": 7.051003086419753,
+          "fullDifferencePercent": 3.9180454894469725,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        },
+        "tablet": {
+          "initialDifferencePercent": 8.956019083658854,
+          "fullDifferencePercent": 2.612488709275525,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        },
+        "mobile": {
+          "initialDifferencePercent": 14.951391420585733,
+          "fullDifferencePercent": 3.0155049251823445,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        }
+      },
+      "sharedVerification": {
+        "report": "migration/evidence/site-verification-v05/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:00:29.020Z"
+      },
+      "contentVerification": {
+        "report": "migration/evidence/site-verification-content-v3/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:36:06.188Z"
+      },
+      "ownerCorrections": {
+        "status": "implemented-and-locally-verified",
+        "removedSections": [
+          "Core Solutions & Capabilities",
+          "The Linchpin Mindset",
+          "The Value We Bring"
+        ],
+        "headingAccentStyle": "upright shared heading typeface",
+        "verification": "migration/evidence/heading-style-removal/report.json",
+        "checkedAt": "2026-12-07T08:14:10.337Z"
+      }
+    },
+    {
+      "path": "/about-us/",
+      "status": "imported",
+      "snapshot": "migration/snapshots/4a42131baad0c6037189.json",
+      "issues": [],
+      "legacyScripts": 23,
+      "visualStatus": "comparison-recorded-review-required",
+      "referenceScreenshots": "captured",
+      "fontLocalization": {
+        "resolved": [
+          "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+          "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+          "https://fonts.googleapis.com/css?family=DM+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap"
+        ],
+        "failures": [],
+        "checkedAt": "2026-12-04T10:55:14.127Z"
+      },
+      "comparison": "migration/evidence/4a42131baad0c6037189/comparison-v01/report.json",
+      "lastMeasuredVisual": {
+        "desktop": {
+          "initialDifferencePercent": 3.4166666666666665,
+          "fullDifferencePercent": 0.0025357307514983865,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        },
+        "tablet": {
+          "initialDifferencePercent": 6.501261393229167,
+          "fullDifferencePercent": 0.003991830245552125,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        },
+        "mobile": {
+          "initialDifferencePercent": 1.3783570300157977,
+          "fullDifferencePercent": 0.005124976796364898,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        }
+      },
+      "sharedVerification": {
+        "report": "migration/evidence/site-verification-v05/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:00:29.020Z"
+      },
+      "contentVerification": {
+        "report": "migration/evidence/site-verification-content-v3/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:36:06.188Z"
+      }
+    },
+    {
+      "path": "/services/",
+      "status": "imported",
+      "snapshot": "migration/snapshots/eeda784ac03011dd5c18.json",
+      "issues": [],
+      "legacyScripts": 23,
+      "visualStatus": "comparison-recorded-review-required",
+      "referenceScreenshots": "captured",
+      "fontLocalization": {
+        "resolved": [
+          "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+          "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+          "https://fonts.googleapis.com/css?family=DM+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap"
+        ],
+        "failures": [],
+        "checkedAt": "2026-12-04T10:55:14.134Z"
+      },
+      "comparison": "migration/evidence/eeda784ac03011dd5c18/comparison-v01/report.json",
+      "lastMeasuredVisual": {
+        "desktop": {
+          "initialDifferencePercent": 3.136033950617284,
+          "fullDifferencePercent": 0.002186306710459558,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        },
+        "tablet": {
+          "initialDifferencePercent": 5.7857513427734375,
+          "fullDifferencePercent": 0.002599330702568864,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        },
+        "mobile": {
+          "initialDifferencePercent": 0.9095880422894641,
+          "fullDifferencePercent": 0.005483220416167136,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        }
+      },
+      "sharedVerification": {
+        "report": "migration/evidence/site-verification-v05/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:00:29.021Z"
+      },
+      "contentVerification": {
+        "report": "migration/evidence/site-verification-content-v3/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:36:06.188Z"
+      },
+      "serviceVideoActivation": {
+        "status": "implemented-and-locally-verified",
+        "mainRouteVideos": "7/7 passed at desktop, tablet and mobile",
+        "detailRouteChecks": "21/21 passed",
+        "redundantOverviewCards": "removed",
+        "stickyServiceNavigation": "removed and locally verified",
+        "navigationVerification": "migration/evidence/services/nav-removal/report.json",
+        "verification": "migration/evidence/services/video-activation-v2/report.json",
+        "checkedAt": "2026-12-07T08:49:33.094Z"
+      }
+    },
+    {
+      "path": "/portfolio/",
+      "status": "imported",
+      "snapshot": "migration/snapshots/81ee5030c7ec90fb6aac.json",
+      "issues": [
+        "External or embedded frame requires verification: https://linchpinglobal.net/35th_national_games_tour"
+      ],
+      "legacyScripts": 24,
+      "visualStatus": "comparison-recorded-review-required",
+      "referenceScreenshots": "captured",
+      "fontLocalization": {
+        "resolved": [
+          "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+          "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+          "https://fonts.googleapis.com/css?family=DM+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap"
+        ],
+        "failures": [],
+        "checkedAt": "2026-12-04T10:55:14.144Z"
+      },
+      "comparison": "migration/evidence/81ee5030c7ec90fb6aac/comparison-v04/report.json",
+      "lastMeasuredVisual": {
+        "desktop": {
+          "initialDifferencePercent": 2.63695987654321,
+          "fullDifferencePercent": 24.614127039900055,
+          "referenceRequestErrors": 5,
+          "previewRequestErrors": 5
+        },
+        "tablet": {
+          "initialDifferencePercent": 3.408177693684896,
+          "fullDifferencePercent": 3.1516017025089607,
+          "referenceRequestErrors": 8,
+          "previewRequestErrors": 5
+        },
+        "mobile": {
+          "initialDifferencePercent": 0.9366265645886499,
+          "fullDifferencePercent": 16.75848197006326,
+          "referenceRequestErrors": 5,
+          "previewRequestErrors": 0
+        }
+      },
+      "sharedVerification": {
+        "report": "migration/evidence/site-verification-v05/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:00:29.021Z"
+      },
+      "tour": {
+        "status": "external-embed-not-independent",
+        "source": "https://linchpinglobal.net/35th_national_games_tour",
+        "next": "Import owner-supplied original static export; then verify all scenes, hotspots, audio/video and independent requests."
+      },
+      "contentVerification": {
+        "report": "migration/evidence/site-verification-content-v3/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:36:06.188Z"
+      },
+      "ownerCardCleanup": {
+        "status": "implemented-and-locally-verified",
+        "frameworkCards": "removed",
+        "singleProjectFilters": "removed",
+        "featuredTour": "preserved",
+        "verification": "migration/evidence/portfolio/card-removal/report.json",
+        "checkedAt": "2026-12-07T08:35:28.359Z"
+      },
+      "blueMallShowcase": {
+        "status": "implemented-and-locally-verified",
+        "source": "owner-supplied screencast, 44.4s 1840x964 VP8, reviewed frame by frame; master not committed",
+        "producedBy": "scripts/make-bluemall-clip.mjs",
+        "served": [
+          "public/media/portfolio/blue-mall-cctv.mp4 (1.2MB)",
+          "public/media/portfolio/blue-mall-cctv.jpg"
+        ],
+        "evidence": "migration/evidence/portfolio-blue-mall/",
+        "viewportsChecked": [
+          "390",
+          "768",
+          "1440",
+          "1728",
+          "1920"
+        ],
+        "playback": "confirmed playing, no console errors, no horizontal overflow",
+        "openItems": "docs/CONTENT-REVIEW.md — client naming, personal data in footage, phone legibility"
+      }
+    },
+    {
+      "path": "/contact-us/",
+      "status": "imported",
+      "snapshot": "migration/snapshots/ae5848da571da2105043.json",
+      "issues": [],
+      "legacyScripts": 23,
+      "visualStatus": "comparison-recorded-review-required",
+      "referenceScreenshots": "captured",
+      "fontLocalization": {
+        "resolved": [
+          "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+          "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+          "https://fonts.googleapis.com/css?family=DM+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap"
+        ],
+        "failures": [],
+        "checkedAt": "2026-12-04T10:55:14.184Z"
+      },
+      "comparison": "migration/evidence/ae5848da571da2105043/comparison-v01/report.json",
+      "lastMeasuredVisual": {
+        "desktop": {
+          "initialDifferencePercent": 2.071604938271605,
+          "fullDifferencePercent": 0.007716049382716049,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        },
+        "tablet": {
+          "initialDifferencePercent": 2.349853515625,
+          "fullDifferencePercent": 0.010942720380364944,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        },
+        "mobile": {
+          "initialDifferencePercent": 1.6387167335034634,
+          "fullDifferencePercent": 0.015634771732332707,
+          "referenceRequestErrors": 0,
+          "previewRequestErrors": 0
+        }
+      },
+      "sharedVerification": {
+        "report": "migration/evidence/site-verification-v05/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:00:29.021Z"
+      },
+      "formStatus": "No form fields in captured source. Read-only rendered audit and original form settings needed before implementation.",
+      "contentVerification": {
+        "report": "migration/evidence/site-verification-content-v3/report.json",
+        "status": "passed",
+        "checkedAt": "2026-12-04T13:36:06.188Z"
+      }
+    }
+  ],
+  "blockers": [
+    "The supplied .git directory is empty, so Git status and local checkpoint commits are unavailable in this workspace.",
+    "Commercial metrics, global-delivery language, rapid-delivery timing and outcome claims require owner confirmation before production release.",
+    "The proposed hello@linchpinglobal.net mailbox and official social-profile destinations are not verified.",
+    "Newsletter and contact-form delivery requirements are not configured; no functional forms were fabricated.",
+    "The local owner-supplied 35th National Games tour entry is verified, but full scenes, hotspots, audio/video and network independence require a dedicated interactive audit."
+  ],
+  "nextAction": "Owner review: Blue Mall open items in docs/CONTENT-REVIEW.md (client naming, personal data visible in the footage). Nothing pushed or deployed.",
+  "updated": "2026-12-04T20:49:00+05:00",
+  "checkpoint": "approved-logo-updated",
+  "mouseTrackerRemoval": {
+    "status": "implemented-local-verification-passed",
+    "evidence": "migration/MOUSE-TRACKER-REMOVAL.md",
+    "screenshot": "migration/evidence/mouse-tracker-removal/home-desktop.png",
+    "scope": "Removed only the shared decorative mouse tracker; other pointer-driven interactions remain.",
+    "verification": "Source scan passed; tests 4/4 passed; typecheck passed; production build passed; desktop browser DOM check passed."
+  },
+  "logoUpdate": {
+    "status": "implemented-local-verification-passed",
+    "source": "/home/user/Linchpin/Website_revamping/public/media/logo.webp",
+    "asset": "public/media/logo.webp",
+    "sha256": "42f92c22fbbb98c61ea61e8c4cf9aa6dd1b607135ff2f1fb5de7417327350665",
+    "evidence": "migration/LOGO-UPDATE.md",
+    "screenshots": [
+      "migration/evidence/logo-update/home-desktop.png",
+      "migration/evidence/logo-update/home-tablet.png",
+      "migration/evidence/logo-update/home-mobile.png"
+    ],
+    "verification": "Asset hashes match; tests 4/4 passed; typecheck passed; production build passed; desktop, tablet and mobile browser checks passed."
+  },
+  "headerV3": {
+    "request": "remove white rounded nav background; remove nav tab roll hover animation",
+    "status": "implemented-and-locally-verified",
+    "evidence": "migration/evidence/header-v3/NOTES.md",
+    "viewports": [
+      "1440",
+      "820",
+      "390"
+    ],
+    "build": "passed",
+    "typecheck": "passed",
+    "unitTests": "17/17 passed",
+    "productionStatus": "not pushed or deployed",
+    "nextAction": "user review of header appearance in light and dark themes"
+  },
+  "heroRedesignV2": {
+    "request": "clip order real estate/agentic/computer vision/VR; unbox the video; remove text below it; slow+zoom+transitions; match supplied comp; change font and text",
+    "status": "implemented-and-locally-verified",
+    "reference": "migration/evidence/hero-redesign-v2/REFERENCE-comp.png",
+    "evidence": "migration/evidence/hero-redesign-v2/NOTES.md",
+    "clipOrder": [
+      "real-estate-digital-twin",
+      "wall-vr-lms",
+      "wall-simulation",
+      "wall-moderation",
+      "agentic-voice-coding",
+      "computer-vision-detection",
+      "vr-training-simulator"
+    ],
+    "motion": {
+      "playbackRate": 0.72,
+      "kenBurns": "22s scale 1.04->1.17",
+      "crossfade": "1.4s",
+      "holdPerClip": "~12.5s"
+    },
+    "font": "Poppins 600 for the home hero headline only (--f-hero); rest of site still Archivo",
+    "build": "passed",
+    "typecheck": "passed",
+    "unitTests": "17/17 passed",
+    "productionStatus": "not pushed or deployed",
+    "nextAction": "client review of the three split panels and the clip cycle length (~90s)",
+    "stage": "16:9, centred, min(74vw,1220px) — cover is an exact fit so no clip is cropped",
+    "commandWall": "supplied three-panel clip split into three sequential scenes; prompt-annotation band cropped out"
+  },
+  "heroIntroSequence": {
+    "status": "implemented-local-evidence-recorded",
+    "order": [
+      "brand words (Envision/Empower/Evaluate)",
+      "headline",
+      "lead paragraph",
+      "buttons",
+      "industries capability strip"
+    ],
+    "implementation": "CSS transition-delay chain on .lp-hero (--t-brand/--t-title/--t-intro/--t-actions/--t-caps); split Eyebrow primitive; no new JS",
+    "evidence": "migration/evidence/hero-intro-sequence/NOTES.md",
+    "viewports": [
+      "desktop 1440x900",
+      "tablet 834x1112",
+      "mobile 390x844",
+      "prefers-reduced-motion"
+    ],
+    "typecheck": "passed",
+    "unitTests": "17/17 passed",
+    "build": "passed",
+    "commit": "not possible - working copy is not a git repository",
+    "productionStatus": "not pushed or deployed"
+  },
+  "responsiveViewability": {
+    "status": "verified",
+    "checkedAt": "2026-12-07",
+    "report": "migration/evidence/responsive-viewability/report.json",
+    "widths": "320px-2560px, 21 widths",
+    "combinations": "126 route/width (6 routes)",
+    "horizontalPageScroll": "none at any width",
+    "defectsFound": 2,
+    "defectsFixed": 2,
+    "defects": [
+      "Footer wordmark clipped (read as \"Linchpir\") below 390px and at/above 1600px — fixed with container-relative sizing.",
+      "Footer wordmark invisible in the day theme (hard-coded near-white stroke) — fixed with a theme-aware stroke."
+    ],
+    "build": "passed",
+    "typecheck": "passed",
+    "productionStatus": "not pushed or deployed"
+  },
+  "ctaButtonStyle": {
+    "status": "implemented-and-locally-verified",
+    "change": "ConsultationCta primary button moved from the light variant to primary, matching the header \"Start Your Project\" pill",
+    "scope": "shared component — Home, About, Services, Portfolio and all seven service-detail routes",
+    "verified": "lime rgb(212,223,34) on ink rgb(5,7,12) across five routes in both themes",
+    "evidence": "migration/evidence/cta-button-style/"
+  },
+  "homeRealEstateShowcase": {
+    "status": "implemented-local-review-required",
+    "notes": "migration/HOME-REAL-ESTATE-SHOWCASE.md",
+    "targetedTests": "13/13 passed",
+    "isolatedLayoutChecks": "12/12 passed; fallback fonts",
+    "fullSiteBuildAndBrowser": "not verified",
+    "productionStatus": "not deployed"
+  }
+}

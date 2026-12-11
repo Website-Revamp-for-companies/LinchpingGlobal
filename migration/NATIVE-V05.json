@@ -1,0 +1,146 @@
+{
+  "status": "implemented-browser-verification-pending",
+  "routes": {
+    "/": {
+      "snapshot": "migration/snapshots/home.json",
+      "sourceBodySha256": "c9940e2b7668b1a8066916dcafa59756b5068cf110203d19923bc021a1b42296",
+      "pageId": 30,
+      "sections": [
+        {
+          "component": "HomeHero",
+          "sourceId": "c00d245"
+        },
+        {
+          "component": "HomeServicesOverview",
+          "sourceId": "1e94da7"
+        },
+        {
+          "component": "HomeMindset",
+          "sourceId": "afa251d"
+        },
+        {
+          "component": "HomeValueProposition",
+          "sourceId": "6b36333"
+        },
+        {
+          "component": "HomeFrequentlyAskedQuestions",
+          "sourceId": "7c057a0"
+        }
+      ],
+      "structuralSha256": "1ab5cb3fa613d9d7a04569689ec7f5b07f8d2ea7d57d9b25ac1012b483f954e7"
+    },
+    "/about-us/": {
+      "snapshot": "migration/snapshots/4a42131baad0c6037189.json",
+      "sourceBodySha256": "8224dda91cd2fe02830330be5e4639cc31066a856f4b5857af7cedea92c2176f",
+      "pageId": 875,
+      "sections": [
+        {
+          "component": "AboutHero",
+          "sourceId": "c00d245"
+        },
+        {
+          "component": "AboutMission",
+          "sourceId": "2da3773"
+        },
+        {
+          "component": "AboutMindset",
+          "sourceId": "17bd062"
+        },
+        {
+          "component": "AboutFrequentlyAskedQuestions",
+          "sourceId": "3163590"
+        }
+      ],
+      "structuralSha256": "bb8911f664355f362b9061749748e86d19fa4eb0b209d31e78c8e6519c8a57fb"
+    },
+    "/services/": {
+      "snapshot": "migration/snapshots/eeda784ac03011dd5c18.json",
+      "sourceBodySha256": "adb3628d7d2f48a2947a0e210da00095b2429a7feedd670e097b671770d84a2d",
+      "pageId": 688,
+      "sections": [
+        {
+          "component": "ServicesHero",
+          "sourceId": "c00d245"
+        },
+        {
+          "component": "ServicesRealEstate",
+          "sourceId": "1e94da7"
+        },
+        {
+          "component": "ServicesHealthcare",
+          "sourceId": "f143658"
+        },
+        {
+          "component": "ServicesVirtualTours",
+          "sourceId": "deb9209"
+        },
+        {
+          "component": "ServicesArtificialIntelligence",
+          "sourceId": "7800b71"
+        },
+        {
+          "component": "ServicesContactCallToAction",
+          "sourceId": "f6977f5"
+        }
+      ],
+      "structuralSha256": "0ebe63caa7ce02ff6de0401943ace715b09b2885fb8fae8d0d49fa906ae44b75"
+    },
+    "/portfolio/": {
+      "snapshot": "migration/snapshots/81ee5030c7ec90fb6aac.json",
+      "sourceBodySha256": "9f774ee3a0a653641225e4502bfa9487cb3dd681fc99cd1a63a97ea70db86aae",
+      "pageId": 1440,
+      "sections": [
+        {
+          "component": "PortfolioHero",
+          "sourceId": "c00d245"
+        },
+        {
+          "component": "PortfolioFeaturedProjects",
+          "sourceId": "1e94da7"
+        },
+        {
+          "component": "PortfolioProjectCounters",
+          "sourceId": "7800b71"
+        },
+        {
+          "component": "PortfolioContactCallToAction",
+          "sourceId": "f6977f5"
+        }
+      ],
+      "structuralSha256": "d9c78ca2a74d85cddc781f447b9a3813aa03c46d8c51033231ce526ab8cc3029"
+    },
+    "/contact-us/": {
+      "snapshot": "migration/snapshots/ae5848da571da2105043.json",
+      "sourceBodySha256": "0a5cc9bbb31612ff510c868edfffef0f72e24b02434db0a50d324ddc29c309eb",
+      "pageId": 861,
+      "sections": [
+        {
+          "component": "ContactHero",
+          "sourceId": "c00d245"
+        },
+        {
+          "component": "ContactContactDetails",
+          "sourceId": "1e94da7"
+        }
+      ],
+      "structuralSha256": "dc5f32ec022f5de5aea102018b818e9ed3bd0585e564a8d5b76f94369924a3e7"
+    }
+  },
+  "limitations": [
+    "Original CSS hooks and DOM-based interaction adapter retained intentionally.",
+    "Tour interactive verification deferred by owner.",
+    "Source form widgets empty; no endpoint implemented."
+  ],
+  "previousVerification": {
+    "version": "v04",
+    "reportedPassed": 15,
+    "reportedTotal": 15,
+    "tour": "imported; deep verification deferred",
+    "tourFiles": 5778,
+    "portfolioFullDifferencePercent": {
+      "desktop": 17.602117006324665,
+      "tablet": 0.16185035842293907,
+      "mobile": 12.518353542852429
+    }
+  }
+}

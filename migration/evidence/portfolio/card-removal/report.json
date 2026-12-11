@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-07T08:35:28.359Z",
+  "target": "local production build",
+  "results": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "status": 200,
+      "errors": [],
+      "checks": {
+        "feature": 1,
+        "cards": 0,
+        "filters": 0,
+        "iframes": 0,
+        "launch": "Launch Interactive 3D Tour",
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "viewport": "tablet",
+      "width": 1024,
+      "height": 768,
+      "status": 200,
+      "errors": [],
+      "checks": {
+        "feature": 1,
+        "cards": 0,
+        "filters": 0,
+        "iframes": 0,
+        "launch": "Launch Interactive 3D Tour",
+        "overflow": false
+      },
+      "passed": true
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "errors": [],
+      "checks": {
+        "feature": 1,
+        "cards": 0,
+        "filters": 0,
+        "iframes": 0,
+        "launch": "Launch Interactive 3D Tour",
+        "overflow": false
+      },
+      "passed": true
+    }
+  ]
+}

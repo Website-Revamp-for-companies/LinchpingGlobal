@@ -1,0 +1,38 @@
+[
+  {
+    "step": "envision",
+    "state": {
+      "active": "0",
+      "shown": [
+        "envision.png"
+      ]
+    }
+  },
+  {
+    "step": "empower",
+    "state": {
+      "active": "1",
+      "shown": [
+        "empower.png"
+      ]
+    }
+  },
+  {
+    "step": "evaluate",
+    "state": {
+      "active": "2",
+      "shown": [
+        "evaluate.png"
+      ]
+    }
+  },
+  {
+    "headingFonts": {
+      "accent": "\"Archivo Variable\", Archivo, \"Helvetica Neue\", Arial, sans-serif / normal",
+      "rest": "\"Archivo Variable\", Archivo, \"Helvetica Neue\", Arial, sans-serif / normal"
+    }
+  },
+  {
+    "errors": []
+  }
+]

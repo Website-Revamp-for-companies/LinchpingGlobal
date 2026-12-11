@@ -1,0 +1,15 @@
+/*!
+ * Font Awesome Free 5.15.3 by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+ */
+@font-face {
+  font-family: 'Font Awesome 5 Brands';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("/legacy-assets/bbeaaf8c23463c176d0ab97da0aa00cc.eot");
+  src: url("/legacy-assets/10b084403243bf9550082e8baaaf8feb.eot#iefix") format("embedded-opentype"), url("/legacy-assets/eb38ab5b1e72bc06e37f45be02806df4.woff2") format("woff2"), url("/legacy-assets/ebf56364d39cf9f5cece28af1e653e12.woff") format("woff"), url("/legacy-assets/0dd39073386d172ca54569e01fb39955.ttf") format("truetype"), url("/legacy-assets/ce57fe7262778145aba9893aaef77de1.svg#fontawesome") format("svg"); }
+
+.fab {
+  font-family: 'Font Awesome 5 Brands';
+  font-weight: 400; }

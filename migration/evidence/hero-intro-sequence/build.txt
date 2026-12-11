@@ -1,0 +1,37 @@
+
+> linchpin-nextjs-independent@0.1.0 build
+> next build
+
+▲ Next.js 16.5.0 (Turbopack)
+✓ Running next.config.mjs took 24ms
+- Experiments (use with caution):
+  ⨯ useTypeScriptCli
+
+  Running TypeScript ...
+  Finished TypeScript in 5.8s ...
+  Creating an optimized production build ...
+✓ Compiled successfully in 260ms
+  Collecting page data using 5 workers ...
+  Generating static pages using 5 workers (0/14) ...
+  Generating static pages using 5 workers (3/14) 
+  Generating static pages using 5 workers (6/14) 
+  Generating static pages using 5 workers (10/14) 
+✓ Generating static pages using 5 workers (14/14) in 553ms
+  Finalizing page optimization ...
+
+Route (pages)
+┌   /_app
+├   /[[...slug]] (3685 ms)
+│ ├ ● /about-us (399 ms)
+│ ├ ● /portfolio (398 ms)
+│ ├ ● /contact-us (396 ms)
+│ ├ ● /services (396 ms)
+│ ├ ● / (395 ms)
+│ ├ ● /services/ai-automation (395 ms)
+│ ├ ● /services/agentic-ai (395 ms)
+│ └ ● [+5 more paths]
+└ ○ /404
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses getStaticProps)
+
