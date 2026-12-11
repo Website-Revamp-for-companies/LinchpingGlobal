@@ -24,3 +24,7 @@ dist/
 .DS_Store
 Thumbs.db
 EOF*.tsbuildinfo
+
+# Development evidence and build cache
+migration/evidence/
+*.tsbuildinfo
