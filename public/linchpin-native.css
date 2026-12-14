@@ -162,7 +162,8 @@ address { font-style: normal; }
 .lp-hero__canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.6s var(--ease) .4s; }
 .lp-hero__canvas.is-live { opacity: 1; }
 .lp-hero__vignette { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(var(--bg-rgb), .92) 0%, rgba(var(--bg-rgb), .55) 38%, rgba(var(--bg-rgb), 0) 62%), linear-gradient(0deg, var(--ink) 0%, rgba(var(--bg-rgb), 0) 28%); pointer-events: none; }
-.lp-hero__grain { position: absolute; inset: -50%; opacity: .07; pointer-events: none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); animation: lp-grain 1.2s steps(6) infinite; }
+/* Top anchored in vh, not %: a % inset tracks the hero's height, so the layer 'moved' (CLS ~0.48 at 390px) whenever the hero grew while the page was still parsing. */
+.lp-hero__grain { position: absolute; inset: -50vh -50% -50%; opacity: .07; pointer-events: none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); animation: lp-grain 1.2s steps(6) infinite; }
 @keyframes lp-grain { 0% { transform: translate(0, 0); } 33% { transform: translate(-3%, 2%); } 66% { transform: translate(2%, -3%); } 100% { transform: translate(0, 0); } }
 .lp-hero__inner { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 40px; width: 100%; max-width: var(--max); margin: 0 auto; transform: translate3d(0, calc(var(--p, 0) * -90px), 0); opacity: calc(1 - var(--p, 0) * 1.4); }
 .lp-hero__copy { max-width: 980px; }
@@ -1014,8 +1015,18 @@ address { font-style: normal; }
 @media (max-width: 1024px) {
   .lp-nav-toggle { display: block; margin-left: auto; }
   .lp-header__cta { display: none; }
-  .lp-nav { position: fixed; inset: 0; z-index: -1; display: flex; flex-direction: column; justify-content: center; padding: 110px var(--pad) 40px; background: rgba(var(--bg-rgb), .97); backdrop-filter: blur(20px); clip-path: circle(0% at calc(100% - 48px) 44px); transition: clip-path .9s var(--ease-io); visibility: hidden; }
-  .menu-open .lp-nav { clip-path: circle(150% at calc(100% - 48px) 44px); visibility: visible; }
+  /* Full-screen panel. No backdrop-filter: the ground is 97% opaque, so a blur behind it was
+     invisible but forced the GPU to re-blur the animated page under it on every frame of the
+     clip-path reveal (a flicker source on iOS Safari and mid-range Android). Visibility is held
+     until the closing clip-path finishes, so the panel animates away instead of vanishing. */
+  .lp-nav { position: fixed; inset: 0; z-index: -1; display: flex; flex-direction: column; justify-content: center; padding: 110px var(--pad) 40px; background: rgba(var(--bg-rgb), .97); clip-path: circle(0% at calc(100% - 48px) 44px); transition: clip-path .9s var(--ease-io), visibility 0s linear .9s; visibility: hidden; pointer-events: none; overscroll-behavior: contain; }
+  .menu-open .lp-nav { clip-path: circle(150% at calc(100% - 48px) 44px); visibility: visible; pointer-events: auto; transition: clip-path .9s var(--ease-io), visibility 0s; }
+  /* A transformed ancestor becomes the containing block of a fixed descendant. While the menu is
+     open the header must not be mid-slide (show/hide on scroll), or the panel is laid out
+     against the 150px header box and then snaps to the viewport when the slide ends. */
+  .menu-open .lp-header { transform: none !important; transition: none; }
+  /* Nothing behind the opaque panel needs to keep animating while it is open. */
+  .menu-open .lp-blobs i, .menu-open .lp-hero__grain, .menu-open .lp-marquee__track, .menu-open .lp-cta__rings i, .menu-open .lp-scrollcue span { animation-play-state: paused; }
   .menu-open .lp-header__bar { background: transparent !important; border-color: transparent !important; backdrop-filter: none !important; }
   .lp-nav__list { flex-direction: column; gap: 0; }
   .lp-nav__list li { opacity: 0; transform: translateY(30px); transition: opacity .5s, transform .7s var(--ease); }
@@ -2143,4 +2154,107 @@ body.lp-body, html { background: var(--ink); }
 @media (max-width: 480px) {
   .lp-realestate__film { border-radius: 12px; }
   .lp-realestate__caption { left: 5px; bottom: 5px; padding: 5px 7px; font-size: 10px; }
+}
+
+/* ==========================================================================
+   Products: SIMQO (December 2026 product sprint)
+   Built from the existing tokens and glass surfaces; no new typefaces or colours.
+   ========================================================================== */
+.lp-eee h3 { margin-top: 16px; font: 500 clamp(1.8rem, 3vw, 2.8rem)/1 var(--f-display); font-stretch: 116%; letter-spacing: -.04em; }
+.lp-product__eee-title { color: var(--text) !important; font-weight: 600; }
+.lp-product__intro, .lp-product__section { max-width: var(--max); margin: 0 auto; padding: clamp(72px, 10vw, 140px) var(--pad); }
+.lp-product__section + .lp-product__section, .lp-detail__caps + .lp-product__section { padding-top: 0; }
+.lp-product__intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: end; }
+.lp-product__intro h2 { font-size: clamp(2.1rem, 4.4vw, 4.2rem); }
+.lp-product__body { display: grid; gap: 18px; max-width: 58ch; color: var(--muted); font-size: clamp(1.02rem, 1.2vw, 1.15rem); line-height: 1.65; }
+.lp-product__grid { display: grid; gap: 14px; }
+.lp-product__grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.lp-product__card { --mx: 50%; --my: 50%; display: grid; align-content: start; gap: 14px; padding: 26px; min-height: 240px; }
+.lp-product__card h3, .lp-product__flow b { font: 500 clamp(1.15rem, 1.5vw, 1.35rem)/1.2 var(--f-display); font-stretch: 106%; letter-spacing: -.015em; }
+.lp-product__card p, .lp-product__flow p { color: var(--muted); font-size: 15.5px; }
+.lp-product__icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; border: 1px solid var(--line-2); color: var(--lime-ink); background: rgba(var(--fg-rgb), .04); }
+.lp-product__icon .lp-glyph { width: 24px; height: 24px; }
+.lp-product__flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; counter-reset: flow; }
+.lp-product__flow li { position: relative; display: grid; align-content: start; gap: 10px; padding: 26px; }
+.lp-product__step, .lp-product__eval b { font: 500 11.5px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--lime-ink); }
+.lp-product__eval { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.lp-product__eval li { display: grid; align-content: start; gap: 12px; padding: 22px; min-height: 150px; }
+.lp-product__eval span { color: var(--muted); font-size: 15px; }
+.lp-product__eee { padding: 0 !important; margin-top: clamp(28px, 4vw, 48px); }
+.lp-product__player { padding: clamp(8px, 1vw, 12px); border-radius: 28px; max-width: 1100px; margin: clamp(28px, 4vw, 48px) auto 0; }
+
+/* YouTube facade */
+.lp-yt { position: relative; aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; background: #05070c; }
+.lp-yt__facade { position: absolute; inset: 0; display: block; cursor: pointer; }
+.lp-yt__poster, .lp-yt__frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.lp-yt__poster { transition: transform .9s var(--ease), filter .5s; }
+.lp-yt__facade:hover .lp-yt__poster, .lp-yt__facade:focus-visible .lp-yt__poster { transform: scale(1.03); filter: brightness(.88); }
+.lp-yt__play { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: clamp(64px, 8vw, 92px); height: clamp(64px, 8vw, 92px); border-radius: 50%; background: var(--lime); color: var(--on-lime); box-shadow: 0 0 0 10px rgba(212, 223, 34, .18), 0 20px 50px rgba(0, 0, 0, .45); transform: translate(-50%, -50%); transition: transform .5s var(--ease), box-shadow .5s; }
+.lp-yt__play svg { width: 42%; height: 42%; margin-left: 6%; fill: currentColor; }
+.lp-yt__facade:hover .lp-yt__play, .lp-yt__facade:focus-visible .lp-yt__play { transform: translate(-50%, -50%) scale(1.08); box-shadow: 0 0 0 16px rgba(212, 223, 34, .14), 0 20px 50px rgba(0, 0, 0, .45); }
+.lp-yt__hint { position: absolute; left: 16px; bottom: 16px; padding: 8px 12px; border-radius: 999px; background: rgba(5, 7, 12, .72); color: #eef1f6; font: 500 11px/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; }
+.lp-yt__facade:focus-visible { outline: 2px solid var(--lime); outline-offset: -4px; }
+
+/* Products index */
+.lp-products__list { padding-top: clamp(40px, 6vw, 80px); }
+.lp-products__card { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 44px); align-items: center; padding: clamp(10px, 1.2vw, 16px); border-radius: 28px; }
+.lp-products__visual { display: block; border-radius: 20px; overflow: hidden; line-height: 0; }
+.lp-products__poster { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .9s var(--ease); }
+.lp-products__visual:hover .lp-products__poster { transform: scale(1.03); }
+.lp-products__text { display: grid; gap: 14px; padding: clamp(8px, 2vw, 28px); }
+.lp-products__text h2 { font: 500 clamp(2.6rem, 5vw, 4.6rem)/.95 var(--f-display); font-stretch: 116%; letter-spacing: -.04em; }
+.lp-products__text p { color: var(--muted); }
+.lp-products__expansion { font: 500 12px/1.3 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--lime-ink) !important; }
+.lp-products__tagline { color: var(--text) !important; font-weight: 600; }
+.lp-products__badge { justify-self: start; padding: 6px 10px; border-radius: 999px; background: var(--lime); color: var(--on-lime); font: 600 10.5px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; }
+.lp-products__text .lp-buttons { margin-top: 8px; }
+
+/* Home showcase */
+.lp-simqo { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: clamp(28px, 5vw, 80px); align-items: center; max-width: var(--max); margin: 0 auto; padding: clamp(72px, 10vw, 140px) var(--pad); isolation: isolate; }
+.lp-simqo__glow { position: absolute; right: 4%; top: 50%; z-index: -1; width: min(60vw, 760px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(212, 223, 34, .14), rgba(47, 111, 224, .08) 40%, transparent 68%); transform: translateY(-50%); pointer-events: none; }
+.lp-simqo__copy h2 { font-size: clamp(2.2rem, 4.5vw, 4.3rem); }
+.lp-simqo__intro { max-width: 52ch; margin-top: 22px; color: var(--muted); font-size: clamp(1.02rem, 1.2vw, 1.15rem); line-height: 1.6; }
+.lp-simqo__points { display: grid; gap: 0; margin: 28px 0 32px; border-top: 1px solid var(--line); }
+.lp-simqo__points li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.lp-simqo__points b { font: 500 11.5px/1.6 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--lime-ink); }
+.lp-simqo__points span { color: var(--muted); font-size: 15.5px; }
+.lp-simqo__visual { --rx: 0deg; --ry: 0deg; position: relative; display: block; padding: clamp(8px, 1vw, 12px); border-radius: 28px; transform: perspective(1400px) rotateX(var(--rx)) rotateY(var(--ry)); transition: transform .6s var(--ease); }
+.lp-simqo__visual picture, .lp-simqo__visual img { display: block; border-radius: 20px; overflow: hidden; }
+
+/* First paint can happen while the home hero is still being parsed. The showreel band comes
+   first in the source but is ordered after the copy at <=1024px, so it was painted at the top and
+   then pushed down once the copy arrived (CLS ~0.12 at 390px). Keep it hidden until the hero's
+   last child exists. Browsers without :has() ignore the rule and behave as before. */
+.lp-hero--home:not(:has(> .lp-scrollcue)) > .lp-hero__meta { visibility: hidden; }
+
+/* The hero's entrance is pure CSS, so it starts from the head script (`hero-go`, the frame after
+   the hero's last child is parsed) instead of waiting for React to hydrate: on a mid-range phone hydration took
+   ~4.6s, which held the hero intro (the LCP element) back to ~7s. Same transitions, same delays;
+   the runtime still adds .is-in afterwards, which is then a no-op. */
+.hero-go .lp-hero .lp-split .lp-split__i { transform: none; }
+.hero-go .lp-hero [data-reveal]:not(.lp-split) { opacity: 1; transform: none; }
+.hero-go .lp-hero .lp-eyebrow--split .lp-eyebrow__dot, .hero-go .lp-hero .lp-eyebrow--split .lp-eyebrow__i, .hero-go .lp-hero .lp-eyebrow--split .lp-eyebrow__sep, .hero-go .lp-hero .lp-caps li { opacity: 1; transform: none; }
+
+/* Header: products dropdown (compact variant of the services mega menu) */
+.lp-mega--products { width: min(560px, 92vw); }
+.lp-mega--products .lp-mega__inner { grid-template-columns: 230px 1fr; }
+.lp-mega--products .lp-mega__list { grid-template-columns: 1fr; align-content: start; }
+.lp-mega__feature--product { min-height: 230px; justify-content: flex-end; }
+.lp-mega__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; }
+.lp-mega__feature--product::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(5, 7, 12, .92) 20%, rgba(5, 7, 12, 0) 75%); }
+.lp-mega__feature--product > :not(img) { position: relative; z-index: 1; }
+
+@media (max-width: 1180px) {
+  .lp-product__eval { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 1024px) {
+  .lp-product__intro, .lp-simqo, .lp-products__card { grid-template-columns: minmax(0, 1fr); }
+  .lp-product__grid--4, .lp-product__flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lp-simqo__visual { transform: none; }
+}
+@media (max-width: 720px) {
+  .lp-product__grid--4, .lp-product__flow, .lp-product__eval { grid-template-columns: minmax(0, 1fr); }
+  .lp-product__card, .lp-product__eval li { min-height: 0; }
+  .lp-simqo__points li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .lp-yt__hint { display: none; }
 }

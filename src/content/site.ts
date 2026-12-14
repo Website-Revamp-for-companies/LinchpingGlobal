@@ -2,6 +2,7 @@
 // Source: docs/WEBSITE-CONTENT-MASTER.md (December 2026), sections 1–3.
 // Text wrapped in *asterisks* remains a marked accent phrase; headings render it in the same upright typeface.
 import {servicesContent, findService, serviceRoute} from './services';
+import {simqo} from './products';
 
 export const siteContent = {
   name: 'Linchpin Global',
@@ -13,6 +14,7 @@ export const siteContent = {
     {label: 'Home', href: '/'},
     {label: 'About Us', href: '/about-us/'},
     {label: 'Services', href: '/services/'},
+    {label: 'Products', href: '/products/'},
     {label: 'Portfolio', href: '/portfolio/'},
     {label: 'Contact Us', href: '/contact-us/'},
   ],
@@ -62,6 +64,14 @@ export const routeMetadata = {
     title: 'Portfolio | Linchpin Global',
     description: 'Work that turns vision into measurable impact — AI, visual intelligence, remote sensing, simulators, real estate systems, visualization and public-sector initiatives.',
   },
+  '/products/': {
+    title: 'Products | Proprietary Solutions by Linchpin Global',
+    description: 'Proprietary products developed by Linchpin Global, including SIMQO: immersive 3D industrial simulation and VR training for pharmaceutical manufacturing.',
+  },
+  '/products/simqo/': {
+    title: 'SIMQO | Simulation + Quality Operations | VR Training by Linchpin Global',
+    description: 'SIMQO is an immersive 3D industrial simulation and VR training solution by Linchpin Global, with pharmaceutical manufacturing as its flagship application. Request a demo.',
+  },
   '/contact-us/': {
     title: 'Contact Linchpin Global | Start Your Project',
     description: 'Book a free consultation for your Agentic AI, automation, computer vision, remote sensing, simulator, real estate or visualization initiative.',
@@ -74,4 +84,6 @@ export function metadataFor(route: string): {title: string; description: string}
   const service = m ? findService(m[1]) : undefined;
   return service ? {title: `${service.short} | ${service.title} | Linchpin Global`, description: service.summary} : null;
 }
+/** Products shown in the header dropdown and the products index. */
+export const productNav = [{label: simqo.name, href: simqo.route, tagline: simqo.expansion, poster: simqo.poster}];
 export const serviceNav = servicesContent.items.map(s => ({label: s.short, href: serviceRoute(s.id), tagline: s.tagline, visual: s.visual}));

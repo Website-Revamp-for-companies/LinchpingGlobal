@@ -164,3 +164,34 @@
 
 ## Homepage Real Estate showcase
 - Added a matching lead-practice section below E-Learning, using two unique day/night portrait films and the existing service video runtime. See `migration/HOME-REAL-ESTATE-SHOWCASE.md` for scope and verification limitations.
+
+## Stability, performance and SIMQO sprint (2026-12-14)
+Full report: `migration/STABILITY-SPRINT.md`. SIMQO record: `migration/SIMQO-PRODUCT.md`.
+- Mobile menu flicker, root cause: `.lp-nav` is `position: fixed` inside `.lp-header`, whose
+  show/hide-on-scroll uses `transform`. A transformed ancestor is the containing block of a fixed
+  descendant, so a tap while the header was sliding back in laid the "full-screen" panel out
+  against the 150px header box for 17 (Chromium) to 73 (WebKit) frames before it snapped to the
+  viewport. Fixed by settling the header (`.menu-open .lp-header {transform: none}` and removing
+  `is-hidden` on open). Contributing: the panel's `backdrop-filter` re-blurred animated content
+  under a 97%-opaque ground every frame (removed, visually identical); the panel vanished on the
+  next frame when closed (visibility now waits for the clip-path); the hero canvas and blobs kept
+  animating under the open menu (paused).
+- Portfolio CTA, root cause: reveal content is hidden by CSS until an IntersectionObserver
+  callback marks it in. The same-origin 3D tour iframe loaded eagerly (~20MB, WebGL) and shares
+  the page's main thread, delaying that callback by seconds; and any exception during runtime
+  start-up escaped `useEffect`, which made React unmount the whole page. Fixed: the tour loads on
+  intent (20% on screen for 350ms); every runtime feature mounts in isolation; the mount is
+  guarded (static content on failure); a head-script failsafe shows content if the runtime has not
+  started 3s after `load`.
+- Hero canvas: edges drawn in 48 alpha-bucketed paths instead of one stroke per edge; the loop
+  stops when the hero is off screen, the tab is hidden or the menu covers it.
+- Font CLS: Archivo, Instrument Sans and JetBrains Mono are now served from `/fonts/` (copied by
+  `scripts/sync-fonts.mjs`) and the Latin files preloaded; service/product hero CLS 0.14 → 0.
+- Blob `border-radius` morph and grain were measured and kept (no main-thread cost found).
+- A debounce of the tour bridge's MutationObserver was tried and reverted: no measurable effect.
+- Hero entrance trigger: the hero reveal used to wait for React hydration (~4.6s on throttled
+  mobile, which made it the LCP). The head script now adds `hero-go` once the hero's last child is
+  parsed. The CSS transitions and delays are unchanged, and it still animates (24–30 intermediate
+  frames measured). Long-window mobile LCP: /services/ 6.1 → 3.1s, /portfolio/ 10.4 → 3.0s,
+  /contact-us/ 5.6 → 3.2s. The remaining ~3s is the designed 1.16s intro delay plus parse time
+  under 4x CPU.

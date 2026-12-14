@@ -1,5 +1,5 @@
 import type {CSSProperties} from 'react';
-import {serviceNav, siteContent} from '../../content/site';
+import {productNav, serviceNav, siteContent} from '../../content/site';
 import {Arrow, Logo} from './ContentPrimitives';
 import {ServiceVisual} from './ServiceVisual';
 
@@ -13,7 +13,7 @@ export function ThemeToggle() {
 }
 
 export function SiteHeader({pageId, route = '/'}: {pageId: number; route?: string}) {
-  const active = pageById[pageId];
+  const active = route.startsWith('/products/') ? '/products/' : pageById[pageId];
   return <header id="masthead" className="lp-header">
     <div className="header lp-header__bar">
       <a className="lp-header__logo" href="/" aria-label="Linchpin Global home" title={siteContent.logoAlt}><Logo/></a>
@@ -22,12 +22,14 @@ export function SiteHeader({pageId, route = '/'}: {pageId: number; route?: strin
         <ul id="lp-primary-menu" className="lp-nav__list">
           {siteContent.nav.map((item, i) => {
             const isServices = item.href === '/services/';
+            const isProducts = item.href === '/products/';
+            const hasMenu = isServices || isProducts;
             const current = active === item.href;
-            return <li key={item.href} className={`${current ? 'current-menu-item' : ''}${isServices ? ' lp-nav__has-mega' : ''}`} style={{'--i': i} as CSSProperties}>
+            return <li key={item.href} className={`${current ? 'current-menu-item' : ''}${hasMenu ? ' lp-nav__has-mega' : ''}`} style={{'--i': i} as CSSProperties}>
               <a href={item.href} aria-current={current && route === item.href ? 'page' : undefined} data-nav-link="">
                 <span className="lp-nav__num">{String(i + 1).padStart(2, '0')}</span>
                 <span className="lp-nav__label">{item.label}</span>
-                {isServices && <svg className="lp-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg>}
+                {hasMenu && <svg className="lp-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg>}
               </a>
               {isServices && <div className="lp-mega" data-mega="">
                 <div className="lp-mega__inner">
@@ -42,6 +44,21 @@ export function SiteHeader({pageId, route = '/'}: {pageId: number; route?: strin
                       <span><b>{s.label}</b><small>{s.tagline}</small></span>
                     </a></li>)}
                     <li className="lp-mega__all"><a href="/services/">All services overview <Arrow/></a></li>
+                  </ul>
+                </div>
+              </div>}
+              {isProducts && <div className="lp-mega lp-mega--products" data-mega="">
+                <div className="lp-mega__inner">
+                  <a className="lp-mega__feature lp-mega__feature--product" href={productNav[0].href}>
+                    <span className="lp-mega__badge">Proprietary</span>
+                    <img className="lp-mega__poster" src={productNav[0].poster.small} width={640} height={360} alt="" loading="lazy" decoding="async"/>
+                    <b>{productNav[0].label}</b><small>{productNav[0].tagline}</small>
+                  </a>
+                  <ul className="lp-mega__list">
+                    {productNav.map(p => <li key={p.href}><a href={p.href} aria-current={route === p.href ? 'page' : undefined}>
+                      <span><b>{p.label}</b><small>Immersive 3D simulation &amp; VR training for pharmaceutical manufacturing</small></span>
+                    </a></li>)}
+                    <li className="lp-mega__all"><a href="/products/">All products <Arrow/></a></li>
                   </ul>
                 </div>
               </div>}

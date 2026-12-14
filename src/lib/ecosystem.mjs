@@ -74,6 +74,7 @@ export function mountEcosystem(canvas, win = window) {
   const labelled = canvas.dataset.labels !== undefined ? LABELS.map((text, i) => ({text, node: Math.floor((i + 0.5) * nodes.length / LABELS.length)})) : [];
   const lime = sprite('rgba(212,223,34,1)', 64), blue = sprite('rgba(120,170,255,1)', 64);
   const pulses = [];
+  const EDGE_BUCKETS = 49, buckets = Array.from({length: EDGE_BUCKETS}, () => []);
   let W = 0, H = 0, dpr = 1, raf = 0, visible = true, t0 = 0, last = 0;
   let rotY = 0, rotX = mode === 'terrain' ? 0.95 : 0.25, tx = 0, ty = 0, mx = -9999, my = -9999, scrollP = 0;
   const hero = canvas.closest('[data-scrub="hero"]');
@@ -125,13 +126,30 @@ export function mountEcosystem(canvas, win = window) {
       if (d < best) {best = d; hover = i;}
     }
 
+    // Edges are batched into a few alpha buckets: one path and one stroke per bucket instead
+    // of one per edge (~600 a frame on the sphere). Buckets are 1/48 apart, below what the
+    // eye can separate on a 1px hairline; edges lit by the pointer are drawn on their own.
     ctx.lineWidth = 1;
+    for (let k = 0; k < EDGE_BUCKETS; k++) buckets[k].length = 0;
+    const litEdges = [];
     for (let e = 0; e < edges.length; e++) {
       const [a, b] = edges[e], A = nodes[a], B = nodes[b];
-      const depth = (A.f + B.f) / 2, lit = a === hover || b === hover;
-      const alpha = lit ? 0.85 : Math.max(0.03, (depth - 0.62) * 0.55);
-      ctx.strokeStyle = lit ? `rgba(212,223,34,${alpha})` : `rgba(${EDGE},${light ? Math.min(1, alpha * 1.4) : alpha})`;
-      ctx.beginPath(); ctx.moveTo(A.sx, A.sy); ctx.lineTo(B.sx, B.sy); ctx.stroke();
+      if (a === hover || b === hover) {litEdges.push(e); continue;}
+      const depth = (A.f + B.f) / 2, alpha = Math.max(0.03, (depth - 0.62) * 0.55);
+      buckets[Math.min(EDGE_BUCKETS - 1, Math.round((light ? Math.min(1, alpha * 1.4) : alpha) * (EDGE_BUCKETS - 1)))].push(e);
+    }
+    for (let k = 1; k < EDGE_BUCKETS; k++) {
+      const list = buckets[k]; if (!list.length) continue;
+      ctx.strokeStyle = `rgba(${EDGE},${(k / (EDGE_BUCKETS - 1)).toFixed(3)})`;
+      ctx.beginPath();
+      for (const e of list) {const A = nodes[edges[e][0]], B = nodes[edges[e][1]]; ctx.moveTo(A.sx, A.sy); ctx.lineTo(B.sx, B.sy);}
+      ctx.stroke();
+    }
+    if (litEdges.length) {
+      ctx.strokeStyle = 'rgba(212,223,34,0.85)';
+      ctx.beginPath();
+      for (const e of litEdges) {const A = nodes[edges[e][0]], B = nodes[edges[e][1]]; ctx.moveTo(A.sx, A.sy); ctx.lineTo(B.sx, B.sy);}
+      ctx.stroke();
     }
 
     for (let i = 0; i < nodes.length; i++) {
@@ -188,16 +206,23 @@ export function mountEcosystem(canvas, win = window) {
     ctx.globalAlpha = 1;
   }
 
-  const loop = time => {if (!t0) t0 = time; if (visible) draw(time); raf = win.requestAnimationFrame(loop);};
+  // The loop only runs while the hero is on screen, the tab is visible and the full-screen
+  // mobile menu is not covering it; otherwise no frames are requested at all.
+  const root = document.documentElement;
+  const active = () => visible && !document.hidden && !root.classList.contains('menu-open');
+  const loop = time => {raf = 0; if (!active()) return; if (!t0) t0 = time; draw(time); raf = win.requestAnimationFrame(loop);};
+  const wake = () => {if (!reduced && !raf && active()) {last = 0; raf = win.requestAnimationFrame(loop);}};
+  const menuWatch = new win.MutationObserver(wake); menuWatch.observe(root, {attributes: true, attributeFilter: ['class']});
+  document.addEventListener('visibilitychange', wake);
   const ro = new win.ResizeObserver(resize); ro.observe(canvas); resize();
-  const io = new win.IntersectionObserver(([e]) => {visible = e.isIntersecting;}, {threshold: 0}); io.observe(canvas);
+  const io = new win.IntersectionObserver(([e]) => {visible = e.isIntersecting; wake();}, {threshold: 0}); io.observe(canvas);
   win.addEventListener('pointermove', onMove, {passive: true});
   document.documentElement.addEventListener('pointerleave', onLeave);
   win.addEventListener('scroll', onScroll, {passive: true}); onScroll();
-  if (reduced) {draw(0);} else raf = win.requestAnimationFrame(loop);
+  if (reduced) {draw(0);} else wake();
   canvas.classList.add('is-live');
   return () => {
-    win.cancelAnimationFrame(raf); ro.disconnect(); io.disconnect();
+    win.cancelAnimationFrame(raf); raf = -1; ro.disconnect(); io.disconnect(); menuWatch.disconnect(); document.removeEventListener('visibilitychange', wake);
     win.removeEventListener('pointermove', onMove); document.documentElement.removeEventListener('pointerleave', onLeave); win.removeEventListener('scroll', onScroll);
   };
 }

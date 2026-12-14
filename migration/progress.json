@@ -456,5 +456,28 @@
     "isolatedLayoutChecks": "12/12 passed; fallback fonts",
     "fullSiteBuildAndBrowser": "not verified",
     "productionStatus": "not deployed"
+  },
+  "stabilitySprint": {
+    "date": "2026-12-14",
+    "status": "implemented-local-verified-not-deployed",
+    "report": "migration/STABILITY-SPRINT.md",
+    "simqo": "migration/SIMQO-PRODUCT.md",
+    "newRoutes": [
+      "/products/",
+      "/products/simqo/"
+    ],
+    "evidence": {
+      "menu": "migration/evidence/stability-sprint/menu-{baseline,after,final}/report.json",
+      "portfolioCta": "migration/evidence/stability-sprint/portfolio-cta-{baseline,after,final}/report.json",
+      "perf": "migration/evidence/stability-sprint/perf-{baseline,after,final}.json",
+      "responsiveQa": "migration/evidence/stability-sprint/qa-final/report.json + qa-final-wide/report.json"
+    },
+    "knownGaps": [
+      "No real iOS/Android device testing: WebKit and Chromium device emulation only",
+      "Pre-existing unit test failure: /contact-us/ expects hello@linchpinglobal.net, content uses info@",
+      "Pre-existing home hero title re-balance CLS ~0.073 at 390px",
+      "Pre-existing letterboxed hero clip on e-learning service page (shared by SIMQO page)"
+    ],
+    "productionStatus": "not pushed or deployed"
   }
 }

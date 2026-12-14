@@ -91,7 +91,7 @@ export function Logo() {
 /* ----------------------------------------------------------------------------
    Sections
 ---------------------------------------------------------------------------- */
-const heroModes = {home: 'sphere', about: 'helix', services: 'torus', service: 'torus', portfolio: 'terrain', contact: 'orbit'} as const;
+const heroModes = {home: 'sphere', about: 'helix', services: 'torus', service: 'torus', portfolio: 'terrain', contact: 'orbit', products: 'orbit'} as const;
 
 export function PageHero({page, eyebrow, title, intro, children, meta, below, bleedMeta = false}: {page: keyof typeof heroModes; eyebrow: string; title: string; intro?: ReactNode; children?: ReactNode; meta?: ReactNode; below?: ReactNode; bleedMeta?: boolean}) {
   return <section className={`lp-hero lp-hero--${page}`} data-scrub="hero">

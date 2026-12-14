@@ -14,9 +14,12 @@ export function PortfolioContent({tourSrc}: {tourSrc: string}) {
         <p className="lp-tour__project">{featured.title}</p>
       </header>
       <div className="lp-tour__stage" data-tour-frame="">
-        <iframe className="lp-tour__iframe" data-tour-iframe="" src={tourSrc}
+        {/* The tour (~20MB, WebGL, same origin so it shares this page's main thread) starts
+            loading as the visitor approaches it, not with the page: see `data-tour-src` in
+            native-interactions. */}
+        <iframe className="lp-tour__iframe" data-tour-iframe="" data-tour-src={tourSrc}
           title="35th National Games interactive 3D virtual tour"
-          allow="autoplay; fullscreen; xr-spatial-tracking" allowFullScreen loading="eager"/>
+          allow="autoplay; fullscreen; xr-spatial-tracking" allowFullScreen loading="lazy"/>
         <button type="button" className="lp-tour__audio" data-tour-audio="" aria-pressed="false" aria-label="Turn tour sound off">
           <span className="lp-tour__audio-icon" aria-hidden="true"><i/><i/><i/></span>
           <span data-tour-audio-label="">Sound on</span>

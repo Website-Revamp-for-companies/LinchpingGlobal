@@ -20,6 +20,7 @@ function load(file){
   new Function('require','module','exports',result.outputText)(id=>{
     if(id==='react/jsx-runtime')return {jsx,jsxs:jsx,Fragment};
     if(id==='react')return {useEffect:()=>{},useState:value=>[typeof value==='function'?value():value,()=>{}],useRef:value=>({current:value===undefined?null:value})};
+    if(id==='react-dom')return {preconnect:()=>{}};
     if(id.includes('native-interactions'))return {mountNativeInteractions:()=>{}};
     assert(id.startsWith('.'),'Unexpected component dependency: '+id);
     const base=path.resolve(path.dirname(file),id);
@@ -83,11 +84,13 @@ test('redesign renders complete home and services datasets',()=>{
   assert.equal(services.filter(n=>n.props.id==='content').length,1,'Hero scroll target must remain after navigation removal');
   assert(serviceVideos.every(v=>v.props['data-src']&&v.props.poster&&v.props['aria-label']&&v.props.muted&&v.props.loop));
 });
-test('portfolio auto-loads the local full-screen tour with sound enabled',()=>{
+test('portfolio loads the local full-screen tour on approach, with sound enabled',()=>{
   const nodes=all(flatten(SiteBody({route:'/portfolio/',tourLocal:true})));
   const frames=nodes.filter(n=>n.tag==='iframe'&&'data-tour-iframe' in n.props);
   assert.equal(frames.length,1);
-  assert.equal(frames[0].props.src,LOCAL_TOUR);
+  // Deferred: the runtime copies data-tour-src into src once the visitor dwells on the stage.
+  assert.equal(frames[0].props.src,undefined);
+  assert.equal(frames[0].props['data-tour-src'],LOCAL_TOUR);
   assert(String(frames[0].props.allow).includes('autoplay'));
   assert.equal(nodes.filter(n=>'data-tour-launch' in n.props).length,0);
   const audio=nodes.find(n=>'data-tour-audio' in n.props);

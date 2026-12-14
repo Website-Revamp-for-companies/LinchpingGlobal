@@ -3,6 +3,7 @@ import {homeContent} from '../../content/home';
 import {servicesContent, serviceRoute} from '../../content/services';
 import {Showreel} from './Showreel';
 import {RealEstateShowcase} from './RealEstateShowcase';
+import {SimqoShowcase} from './SimqoShowcase';
 import {Arrow, Button, ButtonRow, CapabilityStrip, ConsultationCta, Eyebrow, Glyph, Marquee, PageHero, SectionHeading, SplitTitle} from './ContentPrimitives';
 
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -87,6 +88,8 @@ export function HomeContent() {
         </div>
       </div>
     </section>
+
+    <SimqoShowcase/>
 
     <RealEstateShowcase/>
 
