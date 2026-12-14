@@ -48,7 +48,7 @@ const expectedText={
   '/about-us/':['The Link Between Your Vision and Global Impact.','USA-based technology company','Our Culture & Approach'],
   '/services/':['Technology Enabled for the Big Picture.','Agentic AI & Multi-Agent Systems for Businesses','Computer Vision, Image Processing & Remote Sensing','Public Sector Digital Solutions'],
   '/portfolio/':['Work That Turns Vision Into Measurable Impact.','35th National Games','Large-Scale Public Sector Virtual Tour'],
-  '/contact-us/':['Let’s Envision Your Big Picture Together.','hello@linchpinglobal.net','Request Free Consultation'],
+  '/contact-us/':['Let’s Envision Your Big Picture Together.','info@linchpinglobal.net','Request Free Consultation'],
 };
 for(const [route,info] of Object.entries(manifest.routes))test(`native component structure matches audited capture: ${route}`,()=>{
   const snapshot=JSON.parse(readFileSync(info.snapshot,'utf8'));
