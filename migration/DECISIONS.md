@@ -195,3 +195,10 @@ Full report: `migration/STABILITY-SPRINT.md`. SIMQO record: `migration/SIMQO-PRO
   frames measured). Long-window mobile LCP: /services/ 6.1 → 3.1s, /portfolio/ 10.4 → 3.0s,
   /contact-us/ 5.6 → 3.2s. The remaining ~3s is the designed 1.16s intro delay plus parse time
   under 4x CPU.
+
+## Mobile scroll smoothness and services video frame (2026-12-14)
+Full record: `migration/SCROLL-SMOOTHNESS.md`.
+- Compact-motion profile (`≤1024px or hover:none`): blob glow as radial gradients, no backdrop blur on
+  glass cards, capped reveal stagger with early trigger. Desktop look and timing unchanged.
+- Off-screen sections pause decorative CSS animations at all widths.
+- Service video frames are 16:9 and the video fills them (was a square frame with an empty lower half).

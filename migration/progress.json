@@ -479,5 +479,13 @@
       "Pre-existing letterboxed hero clip on e-learning service page (shared by SIMQO page)"
     ],
     "productionStatus": "not pushed or deployed"
+  },
+  "scrollSmoothness": {
+    "status": "implemented-local-verified",
+    "record": "migration/SCROLL-SMOOTHNESS.md",
+    "evidence": "migration/evidence/scroll-smoothness/",
+    "checkedAt": "2026-12-14T10:45:50.260Z",
+    "productionStatus": "not pushed or deployed",
+    "openGap": "portfolio 3D tour boot cost on mobile"
   }
 }

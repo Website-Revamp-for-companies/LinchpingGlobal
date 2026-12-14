@@ -565,7 +565,7 @@ address { font-style: normal; }
 .lp-svcnav a.is-active span { color: var(--on-lime); }
 .lp-svc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 6vw, 96px); max-width: var(--max); margin: 0 auto; padding: clamp(80px, 10vw, 140px) var(--pad); border-bottom: 1px solid var(--line); scroll-margin-top: 80px; }
 .lp-svc--flip .lp-svc__visual { order: 2; }
-.lp-svc__sticky { position: sticky; top: 160px; aspect-ratio: 1; border: 1px solid var(--line); border-radius: var(--radius); background: radial-gradient(90% 70% at 50% 40%, #0d1a33, var(--ink-2)); overflow: hidden; }
+.lp-svc__sticky { position: sticky; top: 160px; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: var(--radius); background: radial-gradient(90% 70% at 50% 40%, #0d1a33, var(--ink-2)); overflow: hidden; }
 .lp-svc__sticky .sv { position: absolute; inset: 8%; width: auto; }
 .lp-svc__index { position: absolute; right: 18px; top: 14px; font: 500 12px/1 var(--f-mono); color: var(--dim); }
 .lp-svc__kicker { display: flex; gap: 14px; align-items: center; font: 500 12px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
@@ -1397,7 +1397,9 @@ body.lp-body, html { background: var(--ink); }
 .lp-ov__visual { position: relative; display: block; aspect-ratio: 16 / 10; border-radius: 18px; overflow: hidden; background: radial-gradient(90% 70% at 50% 40%, #0d1a33, #05070c); }
 .lp-ov__visual > .sv { position: absolute; left: 50%; top: 50%; width: 62%; transform: translate(-50%, -50%); }
 .lp-service-video { display: block; object-fit: cover; background: radial-gradient(90% 70% at 50% 40%, #0d1a33, #05070c); }
-.lp-ov__visual > .lp-service-video, .lp-svc__sticky > .lp-service-video, .lp-detail__device > .lp-service-video { position: absolute; inset: 0; }
+/* A <video> is a replaced element: `inset: 0` alone keeps its natural 16:9 height and leaves the
+   rest of the frame empty. Size it explicitly so the footage always fills its frame. */
+.lp-ov__visual > .lp-service-video, .lp-svc__sticky > .lp-service-video, .lp-detail__device > .lp-service-video { position: absolute; inset: 0; width: 100%; height: 100%; }
 .lp-ov__body { display: grid; gap: 6px; padding: 16px 12px 10px; }
 .lp-ov__num { display: flex; align-items: center; gap: 10px; font: 500 11px/1 var(--f-mono); color: var(--dim); }
 .lp-ov__num em { font-style: normal; padding: 4px 8px; border-radius: 999px; background: var(--lime); color: var(--on-lime); letter-spacing: .06em; text-transform: uppercase; }
@@ -1922,7 +1924,8 @@ body.lp-body, html { background: var(--ink); }
 .lp-hero--service { justify-content: center; }
 .lp-hero--service .lp-hero__title { font-size: clamp(2.2rem, 4.4vw, 4.6rem) !important; max-width: 16ch !important; }
 .lp-hero--service .lp-hero__meta { justify-self: stretch; }
-.lp-detail__device { aspect-ratio: 4 / 3.2; }
+/* Frames match the 16:9 footage: no empty band, nothing meaningful cropped. */
+.lp-detail__device { aspect-ratio: 16 / 9; }
 .lp-detail__device .lp-service-video { border-radius: inherit; }
 .lp-detail__tagline { margin-bottom: 12px !important; font: 400 clamp(1.4rem, 2.2vw, 2rem)/1.2 var(--f-serif); font-style: italic; color: var(--text); }
 .lp-crumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; font: 500 11.5px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
@@ -2053,7 +2056,7 @@ body.lp-body, html { background: var(--ink); }
   .lp-ov--lead .lp-ov__visual { min-height: 260px; }
   .lp-footer__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .lp-footer__brand, .lp-news { grid-column: 1 / -1; }
-  .lp-detail__device { aspect-ratio: 4 / 3.6; }
+  .lp-detail__device { aspect-ratio: 16 / 9; }
 }
 /* ---------- Reduced motion ---------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
@@ -2257,4 +2260,40 @@ body.lp-body, html { background: var(--ink); }
   .lp-product__card, .lp-product__eval li { min-height: 0; }
   .lp-simqo__points li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .lp-yt__hint { display: none; }
+}
+
+/* ==========================================================================
+   Scroll smoothness (2026-12-14, see migration/SCROLL-SMOOTHNESS.md)
+   ========================================================================== */
+/* Sections scrolled well away (set by the runtime, 25% margin) stop their decorative loops. */
+.lp-offscreen *, .lp-offscreen *::before, .lp-offscreen *::after { animation-play-state: paused !important; }
+
+/* Compact-motion profile: phones, small tablets and touch devices. */
+@media (max-width: 1024px), (hover: none) {
+  /* Background blobs: a soft radial gradient draws the same diffuse glow as a 70px live blur
+     without re-filtering a full-screen layer every frame. The slow drift is kept; the
+     border-radius morph (invisible under that much blur, and a re-raster per frame) is not. */
+  .lp-blobs i { filter: none; border-radius: 50%; animation: lp-drift 34s ease-in-out infinite alternate; }
+  .lp-blobs i:nth-child(1) { background: radial-gradient(closest-side, var(--blob-1) 45%, transparent); }
+  .lp-blobs i:nth-child(2) { background: radial-gradient(closest-side, var(--blob-2) 45%, transparent); animation-delay: -12s; }
+  .lp-blobs i:nth-child(3) { background: radial-gradient(closest-side, var(--blob-3) 45%, transparent); animation-delay: -5s; }
+
+  /* Glass cards: the only thing behind them is the already-blurred blob glow, so a second
+     backdrop blur is visually a no-op, but it is recomputed for every card on every scroll
+     frame because the cards move over a fixed background. Same translucent fill and borders. */
+  .lp-glass, .lp-pillar, .lp-creed__card, .lp-feature, .lp-case, .lp-form, .lp-direct__card, .lp-chips li, .lp-hud, .lp-btn--ghost { backdrop-filter: none; -webkit-backdrop-filter: none; }
+
+  /* Split headings: a compositor layer per word for the page's lifetime is costly on phones;
+     keep the hint only until the heading has revealed. */
+  .lp-split__i { will-change: auto; }
+  .js .lp-split:not(.is-in) .lp-split__i { will-change: transform; }
+
+  /* Reveals: one column means a desktop row stagger becomes a vertical queue, so cap it and
+     shorten the fade. Same motion, arrives with the content. */
+  .js [data-reveal]:not(.lp-split) { transition-duration: .7s, .8s; transition-delay: calc(min(var(--i, 0), 2) * 60ms); }
+  .js .lp-split .lp-split__i { transition-duration: .85s; transition-delay: calc(min(var(--i, 0), 8) * 35ms + 40ms); }
+  /* The hero keeps its choreographed entrance. */
+  .js .lp-hero__title .lp-split__i { transition-delay: calc(var(--t-title) + var(--i, 0) * 60ms); }
+  .js .lp-hero__copy > [data-reveal]:not(.lp-split):not(.lp-eyebrow):not(.lp-hero__actions) { transition-delay: var(--t-intro); }
+  .js .lp-hero__copy > .lp-hero__actions[data-reveal] { transition-delay: var(--t-actions); }
 }

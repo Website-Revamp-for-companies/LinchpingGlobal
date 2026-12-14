@@ -44,6 +44,8 @@ export function mountNativeInteractions(doc = document) {
   const later = (fn, ms) => {const id = win.setTimeout(() => {timers.delete(id); fn();}, ms); timers.add(id); return id;};
   const reduced = win.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = win.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  // Phones and small tablets: matches the CSS compact-motion breakpoint.
+  const compact = win.matchMedia('(max-width: 1024px), (hover: none)').matches;
   // `js` (set by the inline head script) holds reveal content in its pre-animation state. If
   // that script's failsafe already fired (`no-reveal`: the runtime was too slow or never ran),
   // keep content static rather than hiding it again now.
@@ -94,7 +96,10 @@ export function mountNativeInteractions(doc = document) {
         e.target.querySelectorAll('[data-scramble]').forEach(scramble);
         if (e.target.matches('[data-scramble]')) scramble(e.target);
       }
-    }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
+    // Desktop: reveal once 12% is a little way into the viewport. Phones stack every grid into
+    // one tall column and are scrolled fast with a finger, so content there starts revealing
+    // just before it scrolls into view instead of after it is already on screen.
+    }, compact ? {threshold: 0, rootMargin: '0px 0px 12% 0px'} : {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
     try {doc.querySelectorAll('[data-reveal]').forEach(n => io.observe(n));} catch (error) {io.disconnect(); revealAll(); throw error;}
     cleanup.push(() => io.disconnect());
   });
@@ -126,6 +131,20 @@ export function mountNativeInteractions(doc = document) {
   safe('Hero ecosystems + live scenes', () => {
     for (const canvas of doc.querySelectorAll('canvas[data-ecosystem]')) cleanup.push(mountEcosystem(canvas, win));
     cleanup.push(mountScenes(doc));
+  });
+
+  /* Pause decorative CSS animations in sections that are off screen ------- */
+  // The SVG scenes (dash offsets, scans, pulses) animate paint properties, which the browser
+  // recomputes on the main thread every frame even for sections far off screen. Pausing them
+  // while a section is away frees that time for scrolling; they resume just before it returns.
+  safe('Off-screen animation pause', () => {
+    if (typeof win.IntersectionObserver !== 'function') return;
+    const roots = [...doc.querySelectorAll('main section, footer')].filter(n => !n.parentElement?.closest('section, footer'));
+    const io = new win.IntersectionObserver(entries => {
+      for (const e of entries) e.target.classList.toggle('lp-offscreen', !e.isIntersecting);
+    }, {rootMargin: '25% 0px'});
+    roots.forEach(n => io.observe(n));
+    cleanup.push(() => {io.disconnect(); roots.forEach(n => n.classList.remove('lp-offscreen'));});
   });
 
   /* Showreel -------------------------------------------------------------- */
@@ -293,7 +312,16 @@ export function mountNativeInteractions(doc = document) {
       const spy = new win.IntersectionObserver(entries => {
         for (const e of entries) if (e.isIntersecting) {
           const id = e.target.dataset.spy;
-          spyLinks.forEach(a => {const on = a.dataset.spyLink === id; a.classList.toggle('is-active', on); if (on) a.scrollIntoView?.({block: 'nearest', inline: 'center', behavior: reduced ? 'auto' : 'smooth'});});
+          // Centre the active tab by scrolling only the tab strip sideways. scrollIntoView would
+          // also scroll the page, which interrupts a finger fling on phones.
+          spyLinks.forEach(a => {
+            const on = a.dataset.spyLink === id; a.classList.toggle('is-active', on);
+            const strip = on && a.closest('ul');
+            if (strip && strip.scrollWidth > strip.clientWidth) {
+              const ar = a.getBoundingClientRect(), sr = strip.getBoundingClientRect();
+              strip.scrollTo?.({left: strip.scrollLeft + ar.left - sr.left - (strip.clientWidth - ar.width) / 2, behavior: reduced ? 'auto' : 'smooth'});
+            }
+          });
         }
       }, {rootMargin: '-45% 0px -50% 0px'});
       doc.querySelectorAll('[data-spy]').forEach(s => spy.observe(s)); cleanup.push(() => spy.disconnect());
